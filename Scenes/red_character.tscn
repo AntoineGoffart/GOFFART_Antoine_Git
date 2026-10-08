@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://do5dlwftm16oy"]
+
+[ext_resource type="Texture2D" uid="uid://c2l4qa17ufxrh" path="res://Asset/kenney_scribble-dungeons/PNG/Default (64px)/Characters/red_character.png" id="1_lrcj6"]
+
+[node name="red_character" type="Sprite2D" unique_id=440438766]
+texture = ExtResource("1_lrcj6")

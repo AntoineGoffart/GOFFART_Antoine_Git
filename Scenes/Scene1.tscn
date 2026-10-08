@@ -1,0 +1,706 @@
+[gd_scene format=3 uid="uid://bpak0dq1l0kd2"]
+
+[ext_resource type="Texture2D" uid="uid://d7rr7pibjip8" path="res://Asset/kenney_platformer-pack-industrial/Tilesheet/platformerPack_industrial_tilesheet.png" id="1_jard6"]
+[ext_resource type="Texture2D" uid="uid://b4rnj6uj5hi4w" path="res://Asset/kenney_platformer-pack-industrial/PNG/Default size/platformIndustrial_029.png" id="2_d5i7s"]
+[ext_resource type="Texture2D" uid="uid://brt7xcxgf3b86" path="res://Asset/kenney_scribble-dungeons/PNG/Default (64px)/Characters/green_character.png" id="3_g5tfe"]
+[ext_resource type="Script" uid="uid://es7wjlnwxe7c" path="res://green_character.gd" id="4_ixm4b"]
+[ext_resource type="PackedScene" uid="uid://do5dlwftm16oy" path="res://Scenes/red_character.tscn" id="5_d5i7s"]
+
+[node name="Node2D" type="Node2D" unique_id=1245724643]
+
+[node name="PlatformerPackIndustrialTilesheet" type="Sprite2D" parent="." unique_id=176374185]
+position = Vector2(652, -388)
+texture = ExtResource("1_jard6")
+
+[node name="Plateform2D" type="Node2D" parent="." unique_id=1277804418]
+
+[node name="PlatformIndustrial030" type="Sprite2D" parent="Plateform2D" unique_id=326610147]
+position = Vector2(107, 37)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial029" type="Sprite2D" parent="Plateform2D" unique_id=603884949]
+position = Vector2(37, 36)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial031" type="Sprite2D" parent="Plateform2D" unique_id=1954000065]
+position = Vector2(175, 36)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial032" type="Sprite2D" parent="Plateform2D" unique_id=1185293016]
+position = Vector2(245, 36)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial033" type="Sprite2D" parent="Plateform2D" unique_id=580978450]
+position = Vector2(315, 36)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial034" type="Sprite2D" parent="Plateform2D" unique_id=1117177371]
+position = Vector2(385, 36)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial035" type="Sprite2D" parent="Plateform2D" unique_id=306988627]
+position = Vector2(107, 106)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial036" type="Sprite2D" parent="Plateform2D" unique_id=1068286325]
+position = Vector2(37, 105)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial037" type="Sprite2D" parent="Plateform2D" unique_id=2035655284]
+position = Vector2(175, 105)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial038" type="Sprite2D" parent="Plateform2D" unique_id=2142833729]
+position = Vector2(245, 105)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial039" type="Sprite2D" parent="Plateform2D" unique_id=1261221340]
+position = Vector2(315, 105)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial040" type="Sprite2D" parent="Plateform2D" unique_id=1939095605]
+position = Vector2(385, 105)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial041" type="Sprite2D" parent="Plateform2D" unique_id=695293446]
+position = Vector2(107, 176)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial042" type="Sprite2D" parent="Plateform2D" unique_id=999177444]
+position = Vector2(37, 175)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial043" type="Sprite2D" parent="Plateform2D" unique_id=814622616]
+position = Vector2(175, 175)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial044" type="Sprite2D" parent="Plateform2D" unique_id=484298260]
+position = Vector2(245, 175)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial045" type="Sprite2D" parent="Plateform2D" unique_id=497336831]
+position = Vector2(315, 175)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial046" type="Sprite2D" parent="Plateform2D" unique_id=1865645681]
+position = Vector2(385, 175)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial047" type="Sprite2D" parent="Plateform2D" unique_id=1603544266]
+position = Vector2(107, 245)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial048" type="Sprite2D" parent="Plateform2D" unique_id=894545891]
+position = Vector2(37, 244)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial049" type="Sprite2D" parent="Plateform2D" unique_id=1755182752]
+position = Vector2(175, 244)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial050" type="Sprite2D" parent="Plateform2D" unique_id=831257634]
+position = Vector2(245, 244)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial051" type="Sprite2D" parent="Plateform2D" unique_id=2132283612]
+position = Vector2(315, 244)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial052" type="Sprite2D" parent="Plateform2D" unique_id=1499645933]
+position = Vector2(385, 244)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial053" type="Sprite2D" parent="Plateform2D" unique_id=1072570550]
+position = Vector2(107, 314)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial054" type="Sprite2D" parent="Plateform2D" unique_id=410053609]
+position = Vector2(37, 313)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial055" type="Sprite2D" parent="Plateform2D" unique_id=1514753655]
+position = Vector2(175, 313)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial056" type="Sprite2D" parent="Plateform2D" unique_id=987371661]
+position = Vector2(245, 313)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial057" type="Sprite2D" parent="Plateform2D" unique_id=711845594]
+position = Vector2(315, 313)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial058" type="Sprite2D" parent="Plateform2D" unique_id=1623039809]
+position = Vector2(385, 313)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial059" type="Sprite2D" parent="Plateform2D" unique_id=1465887337]
+position = Vector2(107, 384)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial060" type="Sprite2D" parent="Plateform2D" unique_id=690175531]
+position = Vector2(37, 383)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial061" type="Sprite2D" parent="Plateform2D" unique_id=656374145]
+position = Vector2(175, 383)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial062" type="Sprite2D" parent="Plateform2D" unique_id=715426806]
+position = Vector2(245, 383)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial063" type="Sprite2D" parent="Plateform2D" unique_id=1920027169]
+position = Vector2(315, 383)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial064" type="Sprite2D" parent="Plateform2D" unique_id=1010056938]
+position = Vector2(385, 383)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial065" type="Sprite2D" parent="Plateform2D" unique_id=1905762845]
+position = Vector2(524, 37)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial066" type="Sprite2D" parent="Plateform2D" unique_id=762537316]
+position = Vector2(454, 36)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial067" type="Sprite2D" parent="Plateform2D" unique_id=1747545681]
+position = Vector2(592, 36)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial068" type="Sprite2D" parent="Plateform2D" unique_id=844860446]
+position = Vector2(662, 36)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial069" type="Sprite2D" parent="Plateform2D" unique_id=820683242]
+position = Vector2(732, 36)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial070" type="Sprite2D" parent="Plateform2D" unique_id=2072193491]
+position = Vector2(802, 36)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial071" type="Sprite2D" parent="Plateform2D" unique_id=577750283]
+position = Vector2(524, 106)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial072" type="Sprite2D" parent="Plateform2D" unique_id=1614173729]
+position = Vector2(454, 105)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial073" type="Sprite2D" parent="Plateform2D" unique_id=1339103016]
+position = Vector2(592, 105)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial074" type="Sprite2D" parent="Plateform2D" unique_id=1110387871]
+position = Vector2(662, 105)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial075" type="Sprite2D" parent="Plateform2D" unique_id=1749614284]
+position = Vector2(732, 105)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial076" type="Sprite2D" parent="Plateform2D" unique_id=1978451769]
+position = Vector2(802, 105)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial077" type="Sprite2D" parent="Plateform2D" unique_id=788117217]
+position = Vector2(524, 176)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial078" type="Sprite2D" parent="Plateform2D" unique_id=741145662]
+position = Vector2(454, 175)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial079" type="Sprite2D" parent="Plateform2D" unique_id=1542664718]
+position = Vector2(592, 175)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial080" type="Sprite2D" parent="Plateform2D" unique_id=689267136]
+position = Vector2(662, 175)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial081" type="Sprite2D" parent="Plateform2D" unique_id=1458520045]
+position = Vector2(732, 175)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial082" type="Sprite2D" parent="Plateform2D" unique_id=2009513080]
+position = Vector2(802, 175)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial083" type="Sprite2D" parent="Plateform2D" unique_id=1927869739]
+position = Vector2(524, 245)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial084" type="Sprite2D" parent="Plateform2D" unique_id=721810122]
+position = Vector2(454, 244)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial085" type="Sprite2D" parent="Plateform2D" unique_id=540348397]
+position = Vector2(592, 244)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial086" type="Sprite2D" parent="Plateform2D" unique_id=1377062911]
+position = Vector2(662, 244)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial087" type="Sprite2D" parent="Plateform2D" unique_id=229864601]
+position = Vector2(732, 244)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial088" type="Sprite2D" parent="Plateform2D" unique_id=997487046]
+position = Vector2(802, 244)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial089" type="Sprite2D" parent="Plateform2D" unique_id=555323971]
+position = Vector2(524, 314)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial090" type="Sprite2D" parent="Plateform2D" unique_id=899398415]
+position = Vector2(454, 313)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial091" type="Sprite2D" parent="Plateform2D" unique_id=211708850]
+position = Vector2(592, 313)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial092" type="Sprite2D" parent="Plateform2D" unique_id=1628465052]
+position = Vector2(662, 313)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial093" type="Sprite2D" parent="Plateform2D" unique_id=1617173028]
+position = Vector2(732, 313)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial094" type="Sprite2D" parent="Plateform2D" unique_id=1430797722]
+position = Vector2(802, 313)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial095" type="Sprite2D" parent="Plateform2D" unique_id=84368597]
+position = Vector2(524, 384)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial096" type="Sprite2D" parent="Plateform2D" unique_id=1543706419]
+position = Vector2(454, 383)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial097" type="Sprite2D" parent="Plateform2D" unique_id=673034475]
+position = Vector2(592, 383)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial098" type="Sprite2D" parent="Plateform2D" unique_id=805471347]
+position = Vector2(662, 383)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial099" type="Sprite2D" parent="Plateform2D" unique_id=1006809104]
+position = Vector2(732, 383)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial100" type="Sprite2D" parent="Plateform2D" unique_id=1559652434]
+position = Vector2(802, 383)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial101" type="Sprite2D" parent="Plateform2D" unique_id=968641616]
+position = Vector2(870, 36)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial102" type="Sprite2D" parent="Plateform2D" unique_id=328273325]
+position = Vector2(940, 36)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial103" type="Sprite2D" parent="Plateform2D" unique_id=1840033070]
+position = Vector2(1010, 36)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial104" type="Sprite2D" parent="Plateform2D" unique_id=2131868030]
+position = Vector2(1080, 36)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial105" type="Sprite2D" parent="Plateform2D" unique_id=1150720424]
+position = Vector2(870, 105)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial106" type="Sprite2D" parent="Plateform2D" unique_id=1725115525]
+position = Vector2(940, 105)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial107" type="Sprite2D" parent="Plateform2D" unique_id=1861136189]
+position = Vector2(1010, 105)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial108" type="Sprite2D" parent="Plateform2D" unique_id=1364731279]
+position = Vector2(1080, 105)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial109" type="Sprite2D" parent="Plateform2D" unique_id=517835550]
+position = Vector2(870, 175)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial110" type="Sprite2D" parent="Plateform2D" unique_id=373254971]
+position = Vector2(940, 175)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial111" type="Sprite2D" parent="Plateform2D" unique_id=967862467]
+position = Vector2(1010, 175)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial112" type="Sprite2D" parent="Plateform2D" unique_id=530305422]
+position = Vector2(1080, 175)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial113" type="Sprite2D" parent="Plateform2D" unique_id=880126965]
+position = Vector2(870, 244)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial114" type="Sprite2D" parent="Plateform2D" unique_id=721942880]
+position = Vector2(940, 244)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial115" type="Sprite2D" parent="Plateform2D" unique_id=1205906525]
+position = Vector2(1010, 244)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial116" type="Sprite2D" parent="Plateform2D" unique_id=1076755760]
+position = Vector2(1080, 244)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial117" type="Sprite2D" parent="Plateform2D" unique_id=916536649]
+position = Vector2(870, 313)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial118" type="Sprite2D" parent="Plateform2D" unique_id=1497239188]
+position = Vector2(940, 313)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial119" type="Sprite2D" parent="Plateform2D" unique_id=323769778]
+position = Vector2(1010, 313)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial120" type="Sprite2D" parent="Plateform2D" unique_id=672079716]
+position = Vector2(1080, 313)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial121" type="Sprite2D" parent="Plateform2D" unique_id=878476572]
+position = Vector2(870, 383)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial122" type="Sprite2D" parent="Plateform2D" unique_id=1389458011]
+position = Vector2(940, 383)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial123" type="Sprite2D" parent="Plateform2D" unique_id=282210759]
+position = Vector2(1010, 383)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial124" type="Sprite2D" parent="Plateform2D" unique_id=1815958419]
+position = Vector2(1080, 383)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial125" type="Sprite2D" parent="Plateform2D" unique_id=354282526]
+position = Vector2(107, 446)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial126" type="Sprite2D" parent="Plateform2D" unique_id=1168230767]
+position = Vector2(37, 445)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial127" type="Sprite2D" parent="Plateform2D" unique_id=996572210]
+position = Vector2(175, 445)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial128" type="Sprite2D" parent="Plateform2D" unique_id=1832305010]
+position = Vector2(245, 445)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial129" type="Sprite2D" parent="Plateform2D" unique_id=1919507861]
+position = Vector2(315, 445)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial130" type="Sprite2D" parent="Plateform2D" unique_id=1792796240]
+position = Vector2(385, 445)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial131" type="Sprite2D" parent="Plateform2D" unique_id=840691437]
+position = Vector2(107, 515)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial132" type="Sprite2D" parent="Plateform2D" unique_id=563598193]
+position = Vector2(37, 514)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial133" type="Sprite2D" parent="Plateform2D" unique_id=90275602]
+position = Vector2(175, 514)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial134" type="Sprite2D" parent="Plateform2D" unique_id=446373073]
+position = Vector2(245, 514)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial135" type="Sprite2D" parent="Plateform2D" unique_id=836538779]
+position = Vector2(315, 514)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial136" type="Sprite2D" parent="Plateform2D" unique_id=1808071334]
+position = Vector2(385, 514)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial137" type="Sprite2D" parent="Plateform2D" unique_id=1646606100]
+position = Vector2(107, 584)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial138" type="Sprite2D" parent="Plateform2D" unique_id=1577519841]
+position = Vector2(37, 583)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial139" type="Sprite2D" parent="Plateform2D" unique_id=1643043287]
+position = Vector2(175, 583)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial140" type="Sprite2D" parent="Plateform2D" unique_id=287006368]
+position = Vector2(245, 583)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial141" type="Sprite2D" parent="Plateform2D" unique_id=267483029]
+position = Vector2(315, 583)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial142" type="Sprite2D" parent="Plateform2D" unique_id=1775005261]
+position = Vector2(385, 583)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial143" type="Sprite2D" parent="Plateform2D" unique_id=295246527]
+position = Vector2(107, 654)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial144" type="Sprite2D" parent="Plateform2D" unique_id=214241542]
+position = Vector2(37, 653)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial145" type="Sprite2D" parent="Plateform2D" unique_id=1246229704]
+position = Vector2(175, 653)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial146" type="Sprite2D" parent="Plateform2D" unique_id=1346107586]
+position = Vector2(245, 653)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial147" type="Sprite2D" parent="Plateform2D" unique_id=252982341]
+position = Vector2(315, 653)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial148" type="Sprite2D" parent="Plateform2D" unique_id=656860853]
+position = Vector2(385, 653)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial149" type="Sprite2D" parent="Plateform2D" unique_id=1860318245]
+position = Vector2(524, 446)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial150" type="Sprite2D" parent="Plateform2D" unique_id=1895785134]
+position = Vector2(454, 445)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial151" type="Sprite2D" parent="Plateform2D" unique_id=1697257801]
+position = Vector2(592, 445)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial152" type="Sprite2D" parent="Plateform2D" unique_id=424496994]
+position = Vector2(662, 445)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial153" type="Sprite2D" parent="Plateform2D" unique_id=497039355]
+position = Vector2(732, 445)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial154" type="Sprite2D" parent="Plateform2D" unique_id=1929155747]
+position = Vector2(802, 445)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial155" type="Sprite2D" parent="Plateform2D" unique_id=231559029]
+position = Vector2(524, 515)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial156" type="Sprite2D" parent="Plateform2D" unique_id=656802985]
+position = Vector2(454, 514)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial157" type="Sprite2D" parent="Plateform2D" unique_id=385101925]
+position = Vector2(592, 514)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial158" type="Sprite2D" parent="Plateform2D" unique_id=1802170581]
+position = Vector2(662, 514)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial159" type="Sprite2D" parent="Plateform2D" unique_id=1346093291]
+position = Vector2(732, 514)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial160" type="Sprite2D" parent="Plateform2D" unique_id=2097205884]
+position = Vector2(802, 514)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial161" type="Sprite2D" parent="Plateform2D" unique_id=56289263]
+position = Vector2(524, 584)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial162" type="Sprite2D" parent="Plateform2D" unique_id=831307639]
+position = Vector2(454, 583)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial163" type="Sprite2D" parent="Plateform2D" unique_id=1187432576]
+position = Vector2(592, 583)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial164" type="Sprite2D" parent="Plateform2D" unique_id=1639098784]
+position = Vector2(662, 583)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial165" type="Sprite2D" parent="Plateform2D" unique_id=1660951666]
+position = Vector2(732, 583)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial166" type="Sprite2D" parent="Plateform2D" unique_id=2086847390]
+position = Vector2(802, 583)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial167" type="Sprite2D" parent="Plateform2D" unique_id=46853741]
+position = Vector2(524, 654)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial168" type="Sprite2D" parent="Plateform2D" unique_id=307709061]
+position = Vector2(454, 653)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial169" type="Sprite2D" parent="Plateform2D" unique_id=1392419557]
+position = Vector2(592, 653)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial170" type="Sprite2D" parent="Plateform2D" unique_id=1441496314]
+position = Vector2(662, 653)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial171" type="Sprite2D" parent="Plateform2D" unique_id=7516650]
+position = Vector2(732, 653)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial172" type="Sprite2D" parent="Plateform2D" unique_id=1784952770]
+position = Vector2(802, 653)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial173" type="Sprite2D" parent="Plateform2D" unique_id=633951219]
+position = Vector2(870, 445)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial174" type="Sprite2D" parent="Plateform2D" unique_id=609616364]
+position = Vector2(940, 445)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial175" type="Sprite2D" parent="Plateform2D" unique_id=1669390432]
+position = Vector2(1010, 445)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial176" type="Sprite2D" parent="Plateform2D" unique_id=1176716371]
+position = Vector2(1080, 445)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial177" type="Sprite2D" parent="Plateform2D" unique_id=1692638663]
+position = Vector2(870, 514)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial178" type="Sprite2D" parent="Plateform2D" unique_id=414364177]
+position = Vector2(940, 514)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial179" type="Sprite2D" parent="Plateform2D" unique_id=1068061712]
+position = Vector2(1010, 514)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial180" type="Sprite2D" parent="Plateform2D" unique_id=447457999]
+position = Vector2(1080, 514)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial181" type="Sprite2D" parent="Plateform2D" unique_id=61399073]
+position = Vector2(870, 583)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial182" type="Sprite2D" parent="Plateform2D" unique_id=1662676330]
+position = Vector2(940, 583)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial183" type="Sprite2D" parent="Plateform2D" unique_id=1738286733]
+position = Vector2(1010, 583)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial184" type="Sprite2D" parent="Plateform2D" unique_id=1827835728]
+position = Vector2(1080, 583)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial185" type="Sprite2D" parent="Plateform2D" unique_id=40119248]
+position = Vector2(870, 653)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial186" type="Sprite2D" parent="Plateform2D" unique_id=768506419]
+position = Vector2(940, 653)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial187" type="Sprite2D" parent="Plateform2D" unique_id=2097838674]
+position = Vector2(1010, 653)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial188" type="Sprite2D" parent="Plateform2D" unique_id=1563544643]
+position = Vector2(1080, 653)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial189" type="Sprite2D" parent="Plateform2D" unique_id=811090366]
+position = Vector2(1145, 36)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial190" type="Sprite2D" parent="Plateform2D" unique_id=419785304]
+position = Vector2(1145, 105)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial191" type="Sprite2D" parent="Plateform2D" unique_id=1457994023]
+position = Vector2(1145, 175)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial192" type="Sprite2D" parent="Plateform2D" unique_id=525356413]
+position = Vector2(1145, 244)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial193" type="Sprite2D" parent="Plateform2D" unique_id=544321688]
+position = Vector2(1145, 313)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial194" type="Sprite2D" parent="Plateform2D" unique_id=598637072]
+position = Vector2(1145, 383)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial195" type="Sprite2D" parent="Plateform2D" unique_id=475886063]
+position = Vector2(1145, 445)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial196" type="Sprite2D" parent="Plateform2D" unique_id=1935624954]
+position = Vector2(1145, 514)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial197" type="Sprite2D" parent="Plateform2D" unique_id=1278251260]
+position = Vector2(1145, 583)
+texture = ExtResource("2_d5i7s")
+
+[node name="PlatformIndustrial198" type="Sprite2D" parent="Plateform2D" unique_id=1960812782]
+position = Vector2(1145, 653)
+texture = ExtResource("2_d5i7s")
+
+[node name="GreenCharacter" type="Sprite2D" parent="." unique_id=194665461]
+position = Vector2(247, 235)
+texture = ExtResource("3_g5tfe")
+script = ExtResource("4_ixm4b")
+
+[node name="red_character" parent="." unique_id=440438766 instance=ExtResource("5_d5i7s")]
+position = Vector2(803, 106)
+
+[node name="red_character2" parent="." unique_id=1126852988 instance=ExtResource("5_d5i7s")]
+position = Vector2(799, 388)
