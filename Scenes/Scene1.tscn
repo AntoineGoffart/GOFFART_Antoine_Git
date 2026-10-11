@@ -1,16 +1,23 @@
 [gd_scene format=3 uid="uid://bpak0dq1l0kd2"]
 
 [ext_resource type="Texture2D" uid="uid://d7rr7pibjip8" path="res://Asset/kenney_platformer-pack-industrial/Tilesheet/platformerPack_industrial_tilesheet.png" id="1_jard6"]
+[ext_resource type="Texture2D" uid="uid://dlhxraw7l6ccc" path="res://Asset/kenney_platformer-art-requests/Vector/sheet.svg" id="2_cqpro"]
 [ext_resource type="Texture2D" uid="uid://b4rnj6uj5hi4w" path="res://Asset/kenney_platformer-pack-industrial/PNG/Default size/platformIndustrial_029.png" id="2_d5i7s"]
 [ext_resource type="Texture2D" uid="uid://brt7xcxgf3b86" path="res://Asset/kenney_scribble-dungeons/PNG/Default (64px)/Characters/green_character.png" id="3_g5tfe"]
 [ext_resource type="Script" uid="uid://es7wjlnwxe7c" path="res://green_character.gd" id="4_ixm4b"]
 [ext_resource type="PackedScene" uid="uid://do5dlwftm16oy" path="res://Scenes/red_character.tscn" id="5_d5i7s"]
+[ext_resource type="Texture2D" uid="uid://do0s6p2pec7ox" path="res://Asset/kenney_platformer-art-requests/Tiles/swordSilver.png" id="5_g5tfe"]
+[ext_resource type="Texture2D" uid="uid://bkskdiuwbq2dx" path="res://Asset/kenney_platformer-pack-industrial/PNG/Default size/platformIndustrial_057.png" id="8_hdne0"]
 
 [node name="Node2D" type="Node2D" unique_id=1245724643]
 
 [node name="PlatformerPackIndustrialTilesheet" type="Sprite2D" parent="." unique_id=176374185]
 position = Vector2(652, -388)
 texture = ExtResource("1_jard6")
+
+[node name="Sheet" type="Sprite2D" parent="." unique_id=272650142]
+position = Vector2(1944, 345)
+texture = ExtResource("2_cqpro")
 
 [node name="Plateform2D" type="Node2D" parent="." unique_id=1277804418]
 
@@ -694,13 +701,258 @@ texture = ExtResource("2_d5i7s")
 position = Vector2(1145, 653)
 texture = ExtResource("2_d5i7s")
 
+[node name="blocked_wall" type="Node2D" parent="." unique_id=1504135939]
+
+[node name="PlatformIndustrial057" type="Sprite2D" parent="blocked_wall" unique_id=1109427689]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(593, 171)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial060" type="Sprite2D" parent="blocked_wall" unique_id=425887024]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(593, 103)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial061" type="Sprite2D" parent="blocked_wall" unique_id=998864070]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(593, 104)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial062" type="Sprite2D" parent="blocked_wall" unique_id=1939582790]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(593, 34)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial063" type="Sprite2D" parent="blocked_wall" unique_id=150271663]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(593, 441)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial064" type="Sprite2D" parent="blocked_wall" unique_id=540419511]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(593, 511)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial065" type="Sprite2D" parent="blocked_wall" unique_id=585406733]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(593, 653)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial058" type="Sprite2D" parent="blocked_wall" unique_id=1651365423]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(593, 240)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial059" type="Sprite2D" parent="blocked_wall" unique_id=931921605]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(593, 310)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial066" type="Sprite2D" parent="blocked_wall" unique_id=1131559742]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(384, 37)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial067" type="Sprite2D" parent="blocked_wall" unique_id=1427035639]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(384, 103)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial068" type="Sprite2D" parent="blocked_wall" unique_id=339047649]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(384, 104)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial069" type="Sprite2D" parent="blocked_wall" unique_id=1045350255]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(384, 584)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial070" type="Sprite2D" parent="blocked_wall" unique_id=1874514700]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(384, 441)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial071" type="Sprite2D" parent="blocked_wall" unique_id=1479564873]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(384, 511)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial072" type="Sprite2D" parent="blocked_wall" unique_id=2007231874]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(384, 653)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial073" type="Sprite2D" parent="blocked_wall" unique_id=2117360426]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(384, 240)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial074" type="Sprite2D" parent="blocked_wall" unique_id=692222790]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(384, 310)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial075" type="Sprite2D" parent="blocked_wall" unique_id=685133349]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(176, 170)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial076" type="Sprite2D" parent="blocked_wall" unique_id=1461478863]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(176, 102)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial077" type="Sprite2D" parent="blocked_wall" unique_id=308614504]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(176, 103)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial078" type="Sprite2D" parent="blocked_wall" unique_id=165055001]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(176, 377)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial079" type="Sprite2D" parent="blocked_wall" unique_id=2003275875]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(176, 440)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial080" type="Sprite2D" parent="blocked_wall" unique_id=1908490930]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(176, 585)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial081" type="Sprite2D" parent="blocked_wall" unique_id=2141823336]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(176, 652)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial082" type="Sprite2D" parent="blocked_wall" unique_id=91112614]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(176, 239)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial083" type="Sprite2D" parent="blocked_wall" unique_id=95494250]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(176, 34)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial084" type="Sprite2D" parent="blocked_wall" unique_id=85614200]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(802, 170)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial085" type="Sprite2D" parent="blocked_wall" unique_id=316642553]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(802, 102)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial086" type="Sprite2D" parent="blocked_wall" unique_id=1182531646]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(802, 103)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial087" type="Sprite2D" parent="blocked_wall" unique_id=547495130]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(802, 377)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial088" type="Sprite2D" parent="blocked_wall" unique_id=960028120]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(802, 440)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial089" type="Sprite2D" parent="blocked_wall" unique_id=653541087]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(802, 510)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial090" type="Sprite2D" parent="blocked_wall" unique_id=1508595602]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(802, 652)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial091" type="Sprite2D" parent="blocked_wall" unique_id=353233007]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(802, 239)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial092" type="Sprite2D" parent="blocked_wall" unique_id=1717011049]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(802, 309)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial093" type="Sprite2D" parent="blocked_wall" unique_id=1896687339]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(1011, 170)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial094" type="Sprite2D" parent="blocked_wall" unique_id=2081308332]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(1011, 102)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial095" type="Sprite2D" parent="blocked_wall" unique_id=2040123189]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(1011, 103)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial096" type="Sprite2D" parent="blocked_wall" unique_id=301639590]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(1011, 377)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial097" type="Sprite2D" parent="blocked_wall" unique_id=2103977527]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(1011, 440)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial098" type="Sprite2D" parent="blocked_wall" unique_id=193768274]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(1011, 510)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial099" type="Sprite2D" parent="blocked_wall" unique_id=1715665865]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(1011, 652)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial100" type="Sprite2D" parent="blocked_wall" unique_id=500870625]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(1011, 239)
+texture = ExtResource("8_hdne0")
+
+[node name="PlatformIndustrial101" type="Sprite2D" parent="blocked_wall" unique_id=1456387672]
+modulate = Color(0.5231973, 0.5449767, 0.47039098, 1)
+position = Vector2(1011, 309)
+texture = ExtResource("8_hdne0")
+
 [node name="GreenCharacter" type="Sprite2D" parent="." unique_id=194665461]
-position = Vector2(247, 235)
+position = Vector2(61, 306)
 texture = ExtResource("3_g5tfe")
 script = ExtResource("4_ixm4b")
+speed = 1
 
-[node name="red_character" parent="." unique_id=440438766 instance=ExtResource("5_d5i7s")]
-position = Vector2(803, 106)
+[node name="SwordSilver" type="Sprite2D" parent="GreenCharacter" unique_id=615386301]
+position = Vector2(34, 14)
+rotation = 1.5707964
+scale = Vector2(0.835, 0.9)
+texture = ExtResource("5_g5tfe")
 
-[node name="red_character2" parent="." unique_id=1126852988 instance=ExtResource("5_d5i7s")]
-position = Vector2(799, 388)
+[node name="enemies" type="Node2D" parent="." unique_id=1579642052]
+
+[node name="red_character" parent="enemies" unique_id=440438766 instance=ExtResource("5_d5i7s")]
+position = Vector2(731, 108)
+
+[node name="red_character2" parent="enemies" unique_id=1126852988 instance=ExtResource("5_d5i7s")]
+position = Vector2(523, 380)
+
+[node name="red_character3" parent="enemies" unique_id=1753375950 instance=ExtResource("5_d5i7s")]
+position = Vector2(942, 248)
+
+[node name="red_character4" parent="enemies" unique_id=1634075202 instance=ExtResource("5_d5i7s")]
+position = Vector2(311, 176)
+
+[node name="red_character5" parent="enemies" unique_id=1892540844 instance=ExtResource("5_d5i7s")]
+position = Vector2(1119, 344)
