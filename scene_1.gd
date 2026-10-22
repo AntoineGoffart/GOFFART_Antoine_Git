@@ -4,18 +4,16 @@ extends Node2D
 @export var red_character_scene : PackedScene
 @export var purple_character_scene : PackedScene
 
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	for i in range(5):
 		spawn_red_character()  #Fait apparaitre 5 red_character
 	spawn_purple_character()   #Fait apparaitre 1 purple_character
-
-
-
+	
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	pass
-
 
 func spawn_red_character():
 	# Create a new instance of the Mob scene.
@@ -42,3 +40,6 @@ func spawn_purple_character():
 	purple_character.position = purple_character_spawn_location.position
 	
 	add_child(purple_character)
+	
+
+	

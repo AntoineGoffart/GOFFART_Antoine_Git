@@ -20,3 +20,4 @@ target_to_reach.gd
 go_to_target.gd
 go_to_target.gd.uid
 Scenes/Change_color.tscn
+Scenes/wall.tscn
