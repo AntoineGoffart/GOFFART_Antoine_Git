@@ -709,3 +709,14 @@ texture = ExtResource("2_d5i7s")
 [node name="green_character" parent="." unique_id=1400049257 instance=ExtResource("5_ixm4b")]
 position = Vector2(93, 178)
 speed = 2
+[node name="Wall" type="Sprite2D" parent="." unique_id=1980965091]
+position = Vector2(246, 182.62)
+scale = Vector2(1, 5.17)
+texture = ExtResource("6_g5tfe")
+
+[node name="Wall2" type="Sprite2D" parent="." unique_id=1094852349 node_paths=PackedStringArray("marker_wall")]
+position = Vector2(246, 503)
+scale = Vector2(1, 5.17)
+texture = ExtResource("6_g5tfe")
+script = ExtResource("7_ixm4b")
+marker_wall = [NodePath("../Marker2D2_wallclosed"), NodePath("../Marker2D_wallopen")]
