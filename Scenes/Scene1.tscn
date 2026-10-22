@@ -5,6 +5,8 @@
 [ext_resource type="PackedScene" uid="uid://cen8j04v08wwu" path="res://Scenes/purple_character.tscn" id="3_d5i7s"]
 [ext_resource type="PackedScene" uid="uid://do5dlwftm16oy" path="res://Scenes/red_character.tscn" id="5_d5i7s"]
 [ext_resource type="PackedScene" uid="uid://dt1nk3qnnashu" path="res://Scenes/green_character.tscn" id="5_ixm4b"]
+[ext_resource type="Texture2D" uid="uid://bbj4balg1br4p" path="res://Asset/kenney_platformer-art-requests/Tiles/laserRedVertical.png" id="6_g5tfe"]
+[ext_resource type="Script" uid="uid://csyjebdix03d5" path="res://Scenes/open_close_wall.gd" id="7_ixm4b"]
 
 [sub_resource type="Curve2D" id="Curve2D_d5i7s"]
 _data = {
@@ -709,6 +711,17 @@ texture = ExtResource("2_d5i7s")
 [node name="green_character" parent="." unique_id=1400049257 instance=ExtResource("5_ixm4b")]
 position = Vector2(93, 178)
 speed = 2
+
+[node name="Marker2D2_wallclosed" type="Marker2D" parent="." unique_id=602047575]
+position = Vector2(246, 508.99997)
+rotation = 1.5707964
+scale = Vector2(4.615, 1)
+
+[node name="Marker2D_wallopen" type="Marker2D" parent="." unique_id=2001919815]
+position = Vector2(246, 167.99998)
+rotation = 1.5707964
+scale = Vector2(4.615, 1)
+
 [node name="Wall" type="Sprite2D" parent="." unique_id=1980965091]
 position = Vector2(246, 182.62)
 scale = Vector2(1, 5.17)
