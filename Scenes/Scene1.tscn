@@ -10,9 +10,9 @@
 
 [sub_resource type="Curve2D" id="Curve2D_d5i7s"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 144, 5, 0, 0, 0, 0, 1139, 3, 0, 0, 0, 0, 1132, 627, 0, 0, 0, 0, 144, 5, 0, 0, 0, 0, 641, 646)
+"points": PackedVector2Array(0, 0, 0, 0, 144, 5, 0, 0, 0, 0, 1139, 3, 0, 0, 0, 0, 1132, 627, 0, 0, 0, 0, 144, 5, 0, 0, 0, 0, 1151.4375, 305.99997, 0, 0, 0, 0, 641, 646)
 }
-point_count = 5
+point_count = 6
 
 [node name="Scene1" type="Node2D" unique_id=1245724643]
 script = ExtResource("1_jard6")
@@ -20,6 +20,8 @@ red_character_scene = ExtResource("5_d5i7s")
 purple_character_scene = ExtResource("3_d5i7s")
 
 [node name="Path2D" type="Path2D" parent="." unique_id=730090632]
+position = Vector2(131.64322, 0)
+scale = Vector2(0.8844221, 1)
 curve = SubResource("Curve2D_d5i7s")
 
 [node name="PathFollow2D" type="PathFollow2D" parent="Path2D" unique_id=690583468]
