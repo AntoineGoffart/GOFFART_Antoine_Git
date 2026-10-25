@@ -1,16 +1,16 @@
 [gd_scene format=3 uid="uid://do5dlwftm16oy"]
 
 [ext_resource type="Texture2D" uid="uid://c2l4qa17ufxrh" path="res://Asset/kenney_scribble-dungeons/PNG/Default (64px)/Characters/red_character.png" id="1_lrcj6"]
-[ext_resource type="Script" uid="uid://cwnptgk757bwq" path="res://Scripts/red_character.gd" id="2_t0i68"]
+[ext_resource type="Script" uid="uid://d2btspm8qi76b" path="res://Scenes/red_character_characterbody.gd" id="1_t0i68"]
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_5v3e5"]
-radius = 19.026299
+[sub_resource type="CircleShape2D" id="CircleShape2D_uiwfw"]
+radius = 20.0
 
-[node name="red_character" type="Sprite2D" unique_id=781543427]
+[node name="red_character" type="CharacterBody2D" unique_id=1075449357]
+script = ExtResource("1_t0i68")
+
+[node name="red_character_Sprite2D" type="Sprite2D" parent="." unique_id=987005567]
 texture = ExtResource("1_lrcj6")
-script = ExtResource("2_t0i68")
 
-[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1411164608]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=606751783]
-shape = SubResource("CircleShape2D_5v3e5")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1394183837]
+shape = SubResource("CircleShape2D_uiwfw")

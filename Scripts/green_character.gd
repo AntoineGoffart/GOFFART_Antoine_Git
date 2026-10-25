@@ -16,7 +16,6 @@ func _ready() -> void:
 	
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	move_green_character() #Déplacement green_character
 	look_at(get_global_mouse_position()) #Regarde vers la souris
 	#if (Input.is_action_just_pressed("ui_accept")): #Enlève 10 de dégat à chaque touche "espace"
 	#	health = take_damage(health)
@@ -31,12 +30,3 @@ func _process(delta: float) -> void:
 #		print("Not Dead Yet ?")
 #		print(current_health)
 #	return  current_health
-func move_green_character() -> void:
-	if (Input.is_action_pressed("ui_left")):
-		position = position + Vector2(-1,0) * speed
-	if (Input.is_action_pressed("ui_right")):
-		position = position + Vector2(1,0) * speed
-	if (Input.is_action_pressed("ui_up")):
-		position = position + Vector2(0,-1) * speed
-	if (Input.is_action_pressed("ui_down")):
-		position = position + Vector2(0,1) * speed
