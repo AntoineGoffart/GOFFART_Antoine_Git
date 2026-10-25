@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b3rntq3703e0"
+path="res://.godot/imported/fence_normal.obj-2308c6e0a0969d8d1bea8d6483bee14c.mesh"
+
+[deps]
+
+files=["res://.godot/imported/fence_normal.obj-2308c6e0a0969d8d1bea8d6483bee14c.mesh"]
+
+source_file="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Decor/3d/fences/fence_normal/fence_normal.obj"
+dest_files=["res://.godot/imported/fence_normal.obj-2308c6e0a0969d8d1bea8d6483bee14c.mesh", "res://.godot/imported/fence_normal.obj-2308c6e0a0969d8d1bea8d6483bee14c.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

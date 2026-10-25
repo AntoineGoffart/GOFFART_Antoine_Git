@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dxumkc1i7fdl6"
+path="res://.godot/imported/Torch_floor.obj-0af6b287c0619d9e6e5eea82776007fa.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Torch_floor.obj-0af6b287c0619d9e6e5eea82776007fa.mesh"]
+
+source_file="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Decor/3d/cave_torch_wall/obj/Torch_floor.obj"
+dest_files=["res://.godot/imported/Torch_floor.obj-0af6b287c0619d9e6e5eea82776007fa.mesh", "res://.godot/imported/Torch_floor.obj-0af6b287c0619d9e6e5eea82776007fa.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

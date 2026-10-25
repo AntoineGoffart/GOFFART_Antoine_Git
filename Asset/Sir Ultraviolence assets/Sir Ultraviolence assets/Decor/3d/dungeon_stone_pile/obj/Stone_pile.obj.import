@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dqq0bu7hxf4qh"
+path="res://.godot/imported/Stone_pile.obj-7d64ca69e9ce80767ae23a6b6bec705b.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Stone_pile.obj-7d64ca69e9ce80767ae23a6b6bec705b.mesh"]
+
+source_file="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Decor/3d/dungeon_stone_pile/obj/Stone_pile.obj"
+dest_files=["res://.godot/imported/Stone_pile.obj-7d64ca69e9ce80767ae23a6b6bec705b.mesh", "res://.godot/imported/Stone_pile.obj-7d64ca69e9ce80767ae23a6b6bec705b.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

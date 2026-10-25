@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cen8j04v08wwu"]
 
 [ext_resource type="Texture2D" uid="uid://7bqr5miih16r" path="res://Asset/kenney_scribble-dungeons/PNG/Default (64px)/Characters/purple_character.png" id="1_rnari"]
-[ext_resource type="Script" uid="uid://cj8p404gpwckh" path="res://purple_character.gd" id="1_wv0jt"]
+[ext_resource type="Script" uid="uid://cj8p404gpwckh" path="res://Scripts/purple_character.gd" id="1_wv0jt"]
 
 [node name="purple_character" type="Sprite2D" unique_id=2067662094]
 texture = ExtResource("1_rnari")

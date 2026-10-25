@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://co0jus5vc102q"
+path="res://.godot/imported/Stalagmite_big.obj-22b0cf8c367039ecfb1ee11a5427503f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Stalagmite_big.obj-22b0cf8c367039ecfb1ee11a5427503f.mesh"]
+
+source_file="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Decor/3d/cave_stalagmite/medium_obj/Stalagmite_big.obj"
+dest_files=["res://.godot/imported/Stalagmite_big.obj-22b0cf8c367039ecfb1ee11a5427503f.mesh", "res://.godot/imported/Stalagmite_big.obj-22b0cf8c367039ecfb1ee11a5427503f.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,18 +1,21 @@
 [gd_scene format=3 uid="uid://bpak0dq1l0kd2"]
 
-[ext_resource type="Script" uid="uid://b6je65kcjpujs" path="res://scene_1.gd" id="1_jard6"]
+[ext_resource type="Script" uid="uid://b6je65kcjpujs" path="res://Scripts/scene_1.gd" id="1_jard6"]
 [ext_resource type="Texture2D" uid="uid://b4rnj6uj5hi4w" path="res://Asset/kenney_platformer-pack-industrial/PNG/Default size/platformIndustrial_029.png" id="2_d5i7s"]
 [ext_resource type="PackedScene" uid="uid://cen8j04v08wwu" path="res://Scenes/purple_character.tscn" id="3_d5i7s"]
 [ext_resource type="PackedScene" uid="uid://do5dlwftm16oy" path="res://Scenes/red_character.tscn" id="5_d5i7s"]
 [ext_resource type="PackedScene" uid="uid://dt1nk3qnnashu" path="res://Scenes/green_character.tscn" id="5_ixm4b"]
 [ext_resource type="Texture2D" uid="uid://bbj4balg1br4p" path="res://Asset/kenney_platformer-art-requests/Tiles/laserRedVertical.png" id="6_g5tfe"]
-[ext_resource type="Script" uid="uid://csyjebdix03d5" path="res://Scenes/open_close_wall.gd" id="7_ixm4b"]
+[ext_resource type="Script" uid="uid://csyjebdix03d5" path="res://Scripts/open_close_wall.gd" id="7_ixm4b"]
 
 [sub_resource type="Curve2D" id="Curve2D_d5i7s"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 144, 5, 0, 0, 0, 0, 1139, 3, 0, 0, 0, 0, 1132, 627, 0, 0, 0, 0, 144, 5, 0, 0, 0, 0, 1151.4375, 305.99997, 0, 0, 0, 0, 641, 646)
+"points": PackedVector2Array(0, 0, 0, 0, 3.6238756, 4, 0, 0, 0, 0, 1090.7866, 647, 0, 0, 0, 0, 3.6238756, 4)
 }
-point_count = 6
+point_count = 3
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_5v3e5"]
+radius = 19.104973
 
 [node name="Scene1" type="Node2D" unique_id=1245724643]
 script = ExtResource("1_jard6")
@@ -20,13 +23,13 @@ red_character_scene = ExtResource("5_d5i7s")
 purple_character_scene = ExtResource("3_d5i7s")
 
 [node name="Path2D" type="Path2D" parent="." unique_id=730090632]
-position = Vector2(131.64322, 0)
-scale = Vector2(0.8844221, 1)
+position = Vector2(250, 1)
+scale = Vector2(0.82784295, 1)
 curve = SubResource("Curve2D_d5i7s")
 
 [node name="PathFollow2D" type="PathFollow2D" parent="Path2D" unique_id=690583468]
-position = Vector2(144, 5)
-rotation = -0.0020100477
+position = Vector2(3.6238756, 4)
+rotation = 0.5341074
 
 [node name="Plateform2D" type="Node2D" parent="." unique_id=1277804418]
 
@@ -712,7 +715,12 @@ texture = ExtResource("2_d5i7s")
 
 [node name="green_character" parent="." unique_id=1400049257 instance=ExtResource("5_ixm4b")]
 position = Vector2(93, 178)
-speed = 2
+speed = 5
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="green_character" unique_id=1750945853]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="green_character/CharacterBody2D" unique_id=720507878]
+shape = SubResource("CircleShape2D_5v3e5")
 
 [node name="Marker2D2_wallclosed" type="Marker2D" parent="." unique_id=602047575]
 position = Vector2(246, 508.99997)

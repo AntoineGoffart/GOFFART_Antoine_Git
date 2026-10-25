@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b2gnt8j7njlpd"
+path="res://.godot/imported/Piggers.obj-06ae6c15d78b3e6c574bfbf75bbbd28c.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Piggers.obj-06ae6c15d78b3e6c574bfbf75bbbd28c.mesh"]
+
+source_file="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Decor/3d/00TEST/Piggers.obj"
+dest_files=["res://.godot/imported/Piggers.obj-06ae6c15d78b3e6c574bfbf75bbbd28c.mesh", "res://.godot/imported/Piggers.obj-06ae6c15d78b3e6c574bfbf75bbbd28c.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
