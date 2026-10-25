@@ -8,8 +8,8 @@
 [ext_resource type="Texture2D" uid="uid://bbj4balg1br4p" path="res://Asset/kenney_platformer-art-requests/Tiles/laserRedVertical.png" id="6_g5tfe"]
 [ext_resource type="Texture2D" uid="uid://brt7xcxgf3b86" path="res://Asset/kenney_scribble-dungeons/PNG/Default (64px)/Characters/green_character.png" id="6_weq3x"]
 [ext_resource type="Texture2D" uid="uid://dpuvn5k68a57p" path="res://Asset/kenney_platformer-art-requests/Tiles/swordBronze.png" id="7_g4bnc"]
-[ext_resource type="Script" uid="uid://csyjebdix03d5" path="res://Scripts/open_close_wall.gd" id="7_ixm4b"]
 [ext_resource type="Texture2D" uid="uid://d3exxw183lpmt" path="res://Asset/kenney_platformer-art-requests/Tiles/metalLeft.png" id="9_hdne0"]
+[ext_resource type="Script" uid="uid://j3q4vwsu4gpb" path="res://Scenes/wall2_character_body_2d.gd" id="10_weq3x"]
 
 [sub_resource type="Curve2D" id="Curve2D_d5i7s"]
 _data = {
@@ -22,6 +22,12 @@ radius = 19.104973
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5v3e5"]
 size = Vector2(71, 71)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_weq3x"]
+size = Vector2(20, 353)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uiwfw"]
+size = Vector2(20, 363)
 
 [node name="Scene1" type="Node2D" unique_id=1245724643]
 script = ExtResource("1_jard6")
@@ -734,28 +740,6 @@ texture = ExtResource("7_g4bnc")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="green_character_CharacterBody2D2" unique_id=1190130268]
 shape = SubResource("CircleShape2D_5v3e5")
 
-[node name="Marker2D2_wallclosed" type="Marker2D" parent="." unique_id=602047575]
-position = Vector2(246, 508.99997)
-rotation = 1.5707964
-scale = Vector2(4.615, 1)
-
-[node name="Marker2D_wallopen" type="Marker2D" parent="." unique_id=2001919815]
-position = Vector2(246, 167.99998)
-rotation = 1.5707964
-scale = Vector2(4.615, 1)
-
-[node name="Wall" type="Sprite2D" parent="." unique_id=1980965091]
-position = Vector2(246, 182.62)
-scale = Vector2(1, 5.17)
-texture = ExtResource("6_g5tfe")
-
-[node name="Wall2" type="Sprite2D" parent="." unique_id=1094852349 node_paths=PackedStringArray("marker_wall")]
-position = Vector2(246, 503)
-scale = Vector2(1, 5.17)
-texture = ExtResource("6_g5tfe")
-script = ExtResource("7_ixm4b")
-marker_wall = [NodePath("../Marker2D2_wallclosed"), NodePath("../Marker2D_wallopen")]
-
 [node name="outside_wall" type="Node2D" parent="." unique_id=855862676]
 
 [node name="outside_wall" type="StaticBody2D" parent="outside_wall" unique_id=1196385171]
@@ -807,3 +791,42 @@ texture = ExtResource("9_hdne0")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="outside_wall/outside_wall4" unique_id=63699383]
 position = Vector2(-0.5, -0.5)
 shape = SubResource("RectangleShape2D_5v3e5")
+
+[node name="inside_wall" type="Node2D" parent="." unique_id=1752638421]
+
+[node name="Wall_2_CharacterBody2D" type="CharacterBody2D" parent="inside_wall" unique_id=1851175693 node_paths=PackedStringArray("marker_wall")]
+position = Vector2(246, 461)
+scale = Vector2(1, 1.24)
+script = ExtResource("10_weq3x")
+marker_wall = [NodePath("../Marker2D2_wallclosed"), NodePath("../Marker2D_wallopen")]
+
+[node name="Wall2" type="Sprite2D" parent="inside_wall/Wall_2_CharacterBody2D" unique_id=1094852349]
+scale = Vector2(1, 5.17)
+texture = ExtResource("6_g5tfe")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="inside_wall/Wall_2_CharacterBody2D" unique_id=1080507559]
+position = Vector2(0, -6)
+shape = SubResource("RectangleShape2D_weq3x")
+
+[node name="Wall_CharacterBody2D" type="RigidBody2D" parent="inside_wall" unique_id=641373672]
+position = Vector2(275, 178)
+disable_mode = 2
+freeze = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="inside_wall/Wall_CharacterBody2D" unique_id=1063413190]
+position = Vector2(0, 0.5)
+shape = SubResource("RectangleShape2D_uiwfw")
+
+[node name="Wall" type="Sprite2D" parent="inside_wall/Wall_CharacterBody2D" unique_id=1980965091]
+scale = Vector2(1, 5.17)
+texture = ExtResource("6_g5tfe")
+
+[node name="Marker2D_wallopen" type="Marker2D" parent="inside_wall" unique_id=2001919815]
+position = Vector2(246, 167.99998)
+rotation = 1.5707964
+scale = Vector2(4.615, 1)
+
+[node name="Marker2D2_wallclosed" type="Marker2D" parent="inside_wall" unique_id=602047575]
+position = Vector2(246, 508.99997)
+rotation = 1.5707964
+scale = Vector2(4.615, 1)
