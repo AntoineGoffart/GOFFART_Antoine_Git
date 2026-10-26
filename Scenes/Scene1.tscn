@@ -6,15 +6,22 @@
 [ext_resource type="PackedScene" uid="uid://do5dlwftm16oy" path="res://Scenes/red_character.tscn" id="5_d5i7s"]
 [ext_resource type="Script" uid="uid://bremgy7rftvbn" path="res://Scripts/character_body_2d.gd" id="6_cqpro"]
 [ext_resource type="Texture2D" uid="uid://bbj4balg1br4p" path="res://Asset/kenney_platformer-art-requests/Tiles/laserRedVertical.png" id="6_g5tfe"]
-[ext_resource type="Texture2D" uid="uid://b146w72b7dd5j" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Bare hands attack/1.png" id="6_hdne0"]
+[ext_resource type="Texture2D" uid="uid://b0e062hve6fi2" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Weapons/Hammer/attack/1.png" id="6_l1ryk"]
 [ext_resource type="Texture2D" uid="uid://c88ikkbcxvkgw" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/1.png" id="7_g5mvk"]
+[ext_resource type="Texture2D" uid="uid://dene43241ydjb" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Weapons/Hammer/attack/2.png" id="7_vwxur"]
+[ext_resource type="Texture2D" uid="uid://clv7d8yq1osjc" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Weapons/Hammer/attack/3.png" id="8_4wqsg"]
 [ext_resource type="Texture2D" uid="uid://cxkriju41lj5s" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/2.png" id="8_8ouiw"]
 [ext_resource type="Texture2D" uid="uid://d3exxw183lpmt" path="res://Asset/kenney_platformer-art-requests/Tiles/metalLeft.png" id="9_hdne0"]
 [ext_resource type="Texture2D" uid="uid://bt4a6p1g65q21" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/3.png" id="9_pw6r7"]
+[ext_resource type="Texture2D" uid="uid://op103t6mru4t" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Weapons/Hammer/attack/4.png" id="9_unhci"]
 [ext_resource type="Texture2D" uid="uid://8nf60m7lqeop" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/4.png" id="10_ha28x"]
+[ext_resource type="Texture2D" uid="uid://lmdhnqbgvo3m" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Weapons/Hammer/attack/5.png" id="10_rn7gq"]
 [ext_resource type="Script" uid="uid://j3q4vwsu4gpb" path="res://Scenes/wall2_character_body_2d.gd" id="10_weq3x"]
 [ext_resource type="Texture2D" uid="uid://hurhdkp3yvsb" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/5.png" id="11_ldggm"]
+[ext_resource type="Texture2D" uid="uid://c74d15jnn12wm" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Weapons/Hammer/attack/6.png" id="11_ymeuu"]
 [ext_resource type="Texture2D" uid="uid://d01iws5t78qh2" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/7.png" id="12_4duom"]
+[ext_resource type="Texture2D" uid="uid://unnfqb3hp2an" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Weapons/Hammer/attack/7.png" id="12_xi8vr"]
+[ext_resource type="Texture2D" uid="uid://cc0ai3t8xcuu6" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Weapons/Hammer/attack/8.png" id="13_fi7cj"]
 [ext_resource type="Texture2D" uid="uid://c3jjsw01tncnf" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/6.png" id="13_ia3qb"]
 [ext_resource type="Texture2D" uid="uid://ddn46hrfykr21" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/8.png" id="14_l1ryk"]
 [ext_resource type="Texture2D" uid="uid://isdiqub0neo7" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/10.png" id="15_vwxur"]
@@ -24,14 +31,40 @@
 
 [sub_resource type="Curve2D" id="Curve2D_d5i7s"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 3.6238756, 4, 0, 0, 0, 0, 1090.7866, 647, 0, 0, 0, 0, 3.6238756, 4)
+"points": PackedVector2Array(0, 0, 0, 0, 36.23874, 11, 0, 0, 0, 0, 937.37585, 13, 0, 0, 0, 0, 938.58386, 419, 0, 0, 0, 0, 37.446716, 413, 0, 0, 0, 0, 36.23874, 11)
 }
-point_count = 3
+point_count = 5
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_g4bnc"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_5v3e5"]
 animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_vwxur")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_4wqsg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_unhci")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_rn7gq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_ymeuu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_xi8vr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_fi7cj")
+}],
+"loop": 1,
+"name": &"Hammer_attack",
+"speed": 5.0
+}, {
 "frames": [{
 "duration": 1.0,
 "texture": ExtResource("7_g5mvk")
@@ -89,13 +122,13 @@ red_character_scene = ExtResource("5_d5i7s")
 purple_character_scene = ExtResource("3_d5i7s")
 
 [node name="Path2D" type="Path2D" parent="." unique_id=730090632]
-position = Vector2(250, 1)
+position = Vector2(330, 124)
 scale = Vector2(0.82784295, 1)
 curve = SubResource("Curve2D_d5i7s")
 
-[node name="PathFollow2D" type="PathFollow2D" parent="Path2D" unique_id=690583468]
-position = Vector2(3.6238756, 4)
-rotation = 0.5341074
+[node name="PathFollow2D" type="PathFollow2D" parent="Path2D" unique_id=1503040621]
+position = Vector2(36.23874, 11)
+rotation = 0.0022194146
 
 [node name="Plateform2D" type="Node2D" parent="." unique_id=1277804418]
 
@@ -782,10 +815,10 @@ texture = ExtResource("2_d5i7s")
 [node name="green_character_CharacterBody2D2" type="CharacterBody2D" parent="." unique_id=682517938]
 position = Vector2(93, 178)
 script = ExtResource("6_cqpro")
-speed = 5
+speed = 1
 
 [node name="green_character" type="Sprite2D" parent="green_character_CharacterBody2D2" unique_id=654318775]
-texture = ExtResource("6_hdne0")
+texture = ExtResource("6_l1ryk")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="green_character_CharacterBody2D2" unique_id=1190130268]
 shape = SubResource("CapsuleShape2D_g4bnc")
@@ -793,7 +826,9 @@ shape = SubResource("CapsuleShape2D_g4bnc")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="green_character_CharacterBody2D2" unique_id=1427388404]
 sprite_frames = SubResource("SpriteFrames_5v3e5")
 animation = &"walking"
-frame = 11
+
+[node name="Camera2D" type="Camera2D" parent="green_character_CharacterBody2D2" unique_id=1435124570]
+zoom = Vector2(1.645, 1.645)
 
 [node name="outside_wall" type="Node2D" parent="." unique_id=855862676]
 
