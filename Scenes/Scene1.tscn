@@ -15,7 +15,7 @@
 [ext_resource type="Texture2D" uid="uid://op103t6mru4t" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Weapons/Hammer/attack/4.png" id="9_unhci"]
 [ext_resource type="Texture2D" uid="uid://8nf60m7lqeop" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/4.png" id="10_ha28x"]
 [ext_resource type="Texture2D" uid="uid://lmdhnqbgvo3m" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Weapons/Hammer/attack/5.png" id="10_rn7gq"]
-[ext_resource type="Script" uid="uid://j3q4vwsu4gpb" path="res://Scenes/wall2_character_body_2d.gd" id="10_weq3x"]
+[ext_resource type="Script" uid="uid://j3q4vwsu4gpb" path="res://Scripts/wall2_character_body_2d.gd" id="10_weq3x"]
 [ext_resource type="Texture2D" uid="uid://hurhdkp3yvsb" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/5.png" id="11_ldggm"]
 [ext_resource type="Texture2D" uid="uid://c74d15jnn12wm" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Weapons/Hammer/attack/6.png" id="11_ymeuu"]
 [ext_resource type="Texture2D" uid="uid://d01iws5t78qh2" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/7.png" id="12_4duom"]
@@ -112,7 +112,7 @@ animations = [{
 size = Vector2(71, 71)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_weq3x"]
-size = Vector2(20, 353)
+size = Vector2(20, 363.40918)
 
 [node name="Scene1" type="Node2D" unique_id=1245724643]
 script = ExtResource("1_jard6")
@@ -215,7 +215,8 @@ scale = Vector2(1, 5.17)
 texture = ExtResource("6_g5tfe")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="wall_door/Wall_2_CharacterBody2D" unique_id=1080507559]
-position = Vector2(0, -6)
+position = Vector2(0, -0.7953949)
+scale = Vector2(0.99999994, 0.99999994)
 shape = SubResource("RectangleShape2D_weq3x")
 
 [node name="Marker2D_wallopen" type="Marker2D" parent="wall_door" unique_id=2001919815]
@@ -224,7 +225,7 @@ rotation = 1.5707964
 scale = Vector2(4.615, 1)
 
 [node name="Marker2D2_wallclosed" type="Marker2D" parent="wall_door" unique_id=602047575]
-position = Vector2(246, 372)
+position = Vector2(247, 371)
 rotation = 1.5707964
 scale = Vector2(4.615, 1)
 

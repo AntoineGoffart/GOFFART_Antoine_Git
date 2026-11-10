@@ -3,8 +3,6 @@ extends Sprite2D
 @onready var green_character: Sprite2D = $"green_character"
 
 
-@export var speed = 10
-
 # Variables TP sur manipulation des variables
 var health : int = 100
 var current_index : int
@@ -16,7 +14,7 @@ func _ready() -> void:
 	
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	look_at(get_global_mouse_position()) #Regarde vers la souris
+	pass
 	#if (Input.is_action_just_pressed("ui_accept")): #Enlève 10 de dégat à chaque touche "espace"
 	#	health = take_damage(health)
 

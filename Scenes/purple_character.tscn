@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cen8j04v08wwu"]
 
-[ext_resource type="Script" uid="uid://d2btspm8qi76b" path="res://Scenes/red_character_characterbody.gd" id="1_telhl"]
+[ext_resource type="Script" uid="uid://d2btspm8qi76b" path="res://Scripts/red_character_characterbody.gd" id="1_telhl"]
 [ext_resource type="Texture2D" uid="uid://cxdxqn0oiygm6" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Enemies/Test_gopnik/Attack_1/6.png" id="2_rnari"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_telhl"]
