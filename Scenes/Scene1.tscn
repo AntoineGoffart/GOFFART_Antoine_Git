@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://bpak0dq1l0kd2"]
 
 [ext_resource type="Script" uid="uid://b6je65kcjpujs" path="res://Scripts/scene_1.gd" id="1_jard6"]
-[ext_resource type="PackedScene" uid="uid://cen8j04v08wwu" path="res://Scenes/purple_character.tscn" id="3_d5i7s"]
-[ext_resource type="PackedScene" uid="uid://do5dlwftm16oy" path="res://Scenes/red_character.tscn" id="5_d5i7s"]
-[ext_resource type="Script" uid="uid://bremgy7rftvbn" path="res://Scripts/character_body_2d.gd" id="6_cqpro"]
+[ext_resource type="PackedScene" uid="uid://cen8j04v08wwu" path="res://Scenes/Brutus.tscn" id="3_d5i7s"]
+[ext_resource type="PackedScene" uid="uid://do5dlwftm16oy" path="res://Scenes/Meatboy.tscn" id="5_d5i7s"]
+[ext_resource type="Script" uid="uid://bremgy7rftvbn" path="res://Scripts/TheMole_character_body.gd" id="6_cqpro"]
 [ext_resource type="Texture2D" uid="uid://bbj4balg1br4p" path="res://Asset/kenney_platformer-art-requests/Tiles/laserRedVertical.png" id="6_g5tfe"]
 [ext_resource type="Texture2D" uid="uid://b0e062hve6fi2" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Weapons/Hammer/attack/1.png" id="6_l1ryk"]
 [ext_resource type="Texture2D" uid="uid://c88ikkbcxvkgw" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/1.png" id="7_g5mvk"]
@@ -116,8 +116,8 @@ size = Vector2(20, 363.40918)
 
 [node name="Scene1" type="Node2D" unique_id=1245724643]
 script = ExtResource("1_jard6")
-red_character_scene = ExtResource("5_d5i7s")
-purple_character_scene = ExtResource("3_d5i7s")
+Meatboy_scene = ExtResource("5_d5i7s")
+Brutus_scene = ExtResource("3_d5i7s")
 
 [node name="Path2D" type="Path2D" parent="." unique_id=730090632]
 position = Vector2(330, 124)
@@ -128,25 +128,25 @@ curve = SubResource("Curve2D_d5i7s")
 position = Vector2(36.23874, 11)
 rotation = 0.0022194146
 
-[node name="green_character_CharacterBody2D2" type="CharacterBody2D" parent="." unique_id=682517938]
+[node name="TheMole" type="CharacterBody2D" parent="." unique_id=682517938]
 position = Vector2(93, 178)
 script = ExtResource("6_cqpro")
 speed = 1
 
-[node name="green_character" type="Sprite2D" parent="green_character_CharacterBody2D2" unique_id=654318775]
+[node name="green_character" type="Sprite2D" parent="TheMole" unique_id=654318775]
 texture = ExtResource("6_l1ryk")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="green_character_CharacterBody2D2" unique_id=1190130268]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TheMole" unique_id=1190130268]
 position = Vector2(3, 3)
 shape = SubResource("CapsuleShape2D_g4bnc")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="green_character_CharacterBody2D2" unique_id=1427388404]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="TheMole" unique_id=1427388404]
 sprite_frames = SubResource("SpriteFrames_5v3e5")
 animation = &"Hammer_attack"
 frame = 5
 frame_progress = 0.70322955
 
-[node name="Camera2D" type="Camera2D" parent="green_character_CharacterBody2D2" unique_id=1435124570]
+[node name="Camera2D" type="Camera2D" parent="TheMole" unique_id=1435124570]
 zoom = Vector2(1.645, 1.645)
 
 [node name="outside_wall" type="Node2D" parent="." unique_id=855862676]

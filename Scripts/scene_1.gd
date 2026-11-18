@@ -1,45 +1,58 @@
 extends Node2D
 
-# Variables pour exporter les scenes dans l'inspecteur
-@export var red_character_scene : PackedScene
-@export var purple_character_scene : PackedScene
+#TP Classes
+
+
+
+# Variables pour exporter les scenes dans l'inspecteur pour la fonction spawn"
+@export var Meatboy_scene : PackedScene
+@export var Brutus_scene : PackedScene
 
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	for i in range(5):
-		spawn_red_character()  #Fait apparaitre 5 red_character
-	spawn_purple_character()   #Fait apparaitre 1 purple_character
+		spawn_Meatboy()  #Fait apparaitre 5 Meatboy
+	spawn_Brutus()   #Fait apparaitre Brutus
 	
-# Called every frame. 'delta' is the elapsed time since the previous frame.
+	#Création des personnages avec appel de class
+	var Brutus: character = character.new("Brutus", 200,300, "sword", 40)
+	var Meatboy: character = character.new("Le Meatboy", 50,50, "knife", 15)
+	Brutus.display_stat()
+	Meatboy.display_stat()
+
+
 func _process(delta: float) -> void:
 	pass
 
-func spawn_red_character():
+func spawn_Meatboy():
 	# Create a new instance of the Mob scene.
-	var red_character = red_character_scene.instantiate()
+	var Meatboy = Meatboy_scene.instantiate()
 
 	# Choose a random location on Path2D.
-	var red_character_spawn_location = $Path2D/PathFollow2D
-	red_character_spawn_location.progress_ratio = randf()
+	var Meatboy_spawn_location = $Path2D/PathFollow2D
+	Meatboy_spawn_location.progress_ratio = randf()
 	
 	# Set the mob's position to the random location.
-	red_character.position = red_character_spawn_location.position
+	Meatboy.position = Meatboy_spawn_location.position
 	
-	add_child(red_character)
+	add_child(Meatboy)
 	
-func spawn_purple_character():
+func spawn_Brutus():
 	# Create a new instance of the Mob scene.
-	var purple_character = purple_character_scene.instantiate()
+	var Brutus = Brutus_scene.instantiate()
 
 	# Choose a random location on Path2D.
-	var purple_character_spawn_location = $Path2D/PathFollow2D
-	purple_character_spawn_location.progress_ratio = randf()
+	var Brutus_spawn_location = $Path2D/PathFollow2D
+	Brutus_spawn_location.progress_ratio = randf()
 	
 	# Set the mob's position to the random location.
-	purple_character.position = purple_character_spawn_location.position
+	Brutus.position = Brutus_spawn_location.position
 	
-	add_child(purple_character)
+	add_child(Brutus)
 	
+
+
+
 
 	
