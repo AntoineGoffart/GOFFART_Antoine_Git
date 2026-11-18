@@ -15,3 +15,10 @@ func _physics_process(delta: float) -> void:
 		speed = 50
 		
 	move_and_collide(Vector2())
+	
+func _ready() -> void:
+		#Création des personnages avec appel de class
+	var Brutus: character = character.new("Brutus", 300,300)
+	var sword: weapon = weapon.new(weapon.weapontype.BAREHAND)
+	Brutus.display_stat()
+	sword.display_stat_weapon()

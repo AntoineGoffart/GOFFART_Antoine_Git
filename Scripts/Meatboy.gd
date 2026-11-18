@@ -15,3 +15,10 @@ func _physics_process(delta: float) -> void:
 		speed = 50
 		
 	move_and_collide(Vector2())
+
+func _ready() -> void:
+		#Création des personnages avec appel de class
+	var Meatboy: character = character.new("Le Meatboy", 50,50)
+	var knife: weapon = weapon.new(weapon.weapontype.KNIFE)
+	Meatboy.display_stat()
+	knife.display_stat_weapon()

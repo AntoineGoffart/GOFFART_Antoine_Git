@@ -1,6 +1,7 @@
 class_name character
 extends RefCounted
 
+
 #Les variables
 var char_name : String = "TheMole"
 var max_health : int = 300:
@@ -13,8 +14,7 @@ var current_health : int = 100 :
 		current_health = clampi(value,0,max_health)
 	get : 
 		return current_health
-var weapon_damage : int = 50
-var weapon : String = "hammer"
+
 
 
 func print_health() -> void:
@@ -30,22 +30,22 @@ func take_damage(amount : int)-> void:
 	#Permet de printer "Vie max" si la fonction heal est appelée et que la vie est au max selon le perso"
 func heal(amount : int)-> void:
 	current_health += amount
+	print("Je me soigne")
 	if current_health >= max_health:
 		current_health = max_health
 		print("Vie max")
 	
 	#Permet de décrire chaque personnage
 func display_stat()-> void:
-	var message_to_print : String = "{0} a {1}/{2} point de vie, possède un {3} qui fait {4} point de dégat"\
-	.format([char_name, current_health, max_health, weapon, weapon_damage])
+	var message_to_print : String = "{0} a {1}/{2} point de vie"\
+	.format([char_name, current_health, max_health])
 	print(message_to_print)
 	
 	
-func _init(new_char_name : String, new_current_health : int, new_max_health : int, new_weapon : String, new_weapon_damage : int) -> void:
+func _init(new_char_name : String, new_current_health : int, new_max_health : int) -> void:
 	char_name = new_char_name
 	current_health = new_current_health
 	max_health = new_max_health
-	weapon = new_weapon
-	weapon_damage = new_weapon_damage
+
 	
 	
