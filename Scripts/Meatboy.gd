@@ -8,11 +8,13 @@ func _physics_process(delta: float) -> void:
 	position += Vector2(0,2) * speed * delta
 	
 	
-	# patrouille de haut en bas
+	# patrouille de haut en bas et effectue une rotation
 	if global_position.y > 620 : 
 		speed = -50
+		rotation = -90
 	if global_position.y <35 : 
 		speed = 50
+		rotation = 90
 		
 	move_and_collide(Vector2())
 
