@@ -28,10 +28,11 @@
 [ext_resource type="Texture2D" uid="uid://cyu2677nptgxv" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/11.png" id="17_unhci"]
 [ext_resource type="Texture2D" uid="uid://cpw1xwluaieux" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/12.png" id="18_rn7gq"]
 [ext_resource type="Texture2D" uid="uid://dlrvyt1nr6e34" path="res://Asset/Castle-Dungeon_Tiles/Individual_Tiles/A11.png" id="28_l1ryk"]
+[ext_resource type="Script" uid="uid://ctkayab28b12e" path="res://Scripts/wall_character_body_2d.gd" id="28_vwxur"]
 
 [sub_resource type="Curve2D" id="Curve2D_d5i7s"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 36.23874, 11, 0, 0, 0, 0, 937.37585, 13, 0, 0, 0, 0, 938.58386, 419, 0, 0, 0, 0, 37.446716, 413, 0, 0, 0, 0, 36.23874, 11)
+"points": PackedVector2Array(0, 0, 0, 0, 981.5222, 270.93613, 0, 0, 0, 0, 309.70105, 273.2045, 0, 0, 0, 0, 309.70105, -14.878601, 0, 0, 0, 0, 984.3214, -17.146973, 0, 0, 0, 0, 985.72107, 270.93613)
 }
 point_count = 5
 
@@ -120,13 +121,13 @@ Meatboy_scene = ExtResource("5_d5i7s")
 Brutus_scene = ExtResource("3_d5i7s")
 
 [node name="Path2D" type="Path2D" parent="." unique_id=730090632]
-position = Vector2(330, 124)
-scale = Vector2(0.82784295, 1)
+position = Vector2(545.7261, 204.11832)
+scale = Vector2(0.714476, 0.88169014)
 curve = SubResource("Curve2D_d5i7s")
 
 [node name="PathFollow2D" type="PathFollow2D" parent="Path2D" unique_id=1503040621]
-position = Vector2(36.23874, 11)
-rotation = 0.0022194146
+position = Vector2(981.5222, 270.93613)
+rotation = 3.1382163
 
 [node name="TheMole" type="CharacterBody2D" parent="." unique_id=682517938]
 position = Vector2(93, 178)
@@ -204,8 +205,8 @@ shape = SubResource("RectangleShape2D_5v3e5")
 [node name="wall_door" type="Node2D" parent="." unique_id=1752638421]
 
 [node name="Wall_2_CharacterBody2D" type="CharacterBody2D" parent="wall_door" unique_id=1851175693 node_paths=PackedStringArray("marker_wall")]
-position = Vector2(246, 314)
-scale = Vector2(1, 2.1999989)
+position = Vector2(246, 171)
+scale = Vector2(1, 0.8799988)
 script = ExtResource("10_weq3x")
 marker_wall = [NodePath("../Marker2D2_wallclosed"), NodePath("../Marker2D_wallopen")]
 
@@ -219,13 +220,39 @@ position = Vector2(0, -0.7953949)
 scale = Vector2(0.99999994, 0.99999994)
 shape = SubResource("RectangleShape2D_weq3x")
 
-[node name="Marker2D_wallopen" type="Marker2D" parent="wall_door" unique_id=2001919815]
-position = Vector2(246, 167.99998)
+[node name="Marker2D2_wallclosed" type="Marker2D" parent="wall_door" unique_id=602047575]
+position = Vector2(247, 171.99997)
 rotation = 1.5707964
 scale = Vector2(4.615, 1)
 
-[node name="Marker2D2_wallclosed" type="Marker2D" parent="wall_door" unique_id=602047575]
-position = Vector2(247, 371)
+[node name="Marker2D_wallopen" type="Marker2D" parent="wall_door" unique_id=2001919815]
+position = Vector2(246, 1.9999847)
+rotation = 1.5707964
+scale = Vector2(4.615, 1)
+
+[node name="Wall_2_CharacterBody2D2" type="CharacterBody2D" parent="wall_door" unique_id=998286488 node_paths=PackedStringArray("marker_wall")]
+position = Vector2(246, 490)
+scale = Vector2(1, 0.8799988)
+script = ExtResource("28_vwxur")
+marker_wall = [NodePath("../Marker2D2_wallclosed2"), NodePath("../Marker2D_wallopen2")]
+
+[node name="Wall2" type="Sprite2D" parent="wall_door/Wall_2_CharacterBody2D2" unique_id=718375088]
+modulate = Color(0.09803922, 0.09803922, 0.09803922, 1)
+scale = Vector2(1, 5.17)
+texture = ExtResource("6_g5tfe")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="wall_door/Wall_2_CharacterBody2D2" unique_id=1150601266]
+position = Vector2(0, -0.7953949)
+scale = Vector2(0.99999994, 0.99999994)
+shape = SubResource("RectangleShape2D_weq3x")
+
+[node name="Marker2D2_wallclosed2" type="Marker2D" parent="wall_door" unique_id=130629267]
+position = Vector2(247, 488)
+rotation = 1.5707964
+scale = Vector2(4.615, 1)
+
+[node name="Marker2D_wallopen2" type="Marker2D" parent="wall_door" unique_id=165538845]
+position = Vector2(246, 634)
 rotation = 1.5707964
 scale = Vector2(4.615, 1)
 
