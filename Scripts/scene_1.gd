@@ -11,7 +11,7 @@ func _ready() -> void:
 	for i in range(5):
 		spawn_Meatboy()  #Fait apparaitre 5 Meatboy
 	spawn_Brutus()   #Fait apparaitre Brutus
-	
+	print("Il y a 5 Meatboy")
 
 func _process(delta: float) -> void:
 	pass

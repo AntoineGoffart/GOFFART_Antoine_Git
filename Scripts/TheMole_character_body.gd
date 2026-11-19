@@ -42,7 +42,7 @@ func attack_animation()-> void:
 	#Permet de bouger le character avec ZQSD
 func move_TheMole(delta : float) -> Vector2:
 	if (Input.is_action_pressed("ui_left")):
-		position += Vector2(-1,0) * speed
+		position += Vector2(-1,0) * speed 
 	if (Input.is_action_pressed("ui_right")):
 		position += Vector2(1,0) * speed
 	if (Input.is_action_pressed("ui_up")):

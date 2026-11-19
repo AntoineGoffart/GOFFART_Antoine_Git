@@ -15,7 +15,10 @@ var current_health : int = 100 :
 	get : 
 		return current_health
 
-
+func _init(new_char_name : String, new_current_health : int, new_max_health : int) -> void:
+	char_name = new_char_name
+	current_health = new_current_health
+	max_health = new_max_health
 
 func print_health() -> void:
 	return print("Le Hero nommé ",char_name," a ", max_health, " points de vie.")
@@ -40,12 +43,6 @@ func display_stat()-> void:
 	var message_to_print : String = "{0} a {1}/{2} point de vie"\
 	.format([char_name, current_health, max_health])
 	print(message_to_print)
-	
-	
-func _init(new_char_name : String, new_current_health : int, new_max_health : int) -> void:
-	char_name = new_char_name
-	current_health = new_current_health
-	max_health = new_max_health
 
 	
 	
