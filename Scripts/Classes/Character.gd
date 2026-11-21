@@ -1,9 +1,8 @@
 class_name character
-extends RefCounted
 
 
 #Les variables
-var char_name : String = "TheMole"
+var char_name : String = "Inconnu"
 var max_health : int = 300:
 	set(value):
 		max_health = clampi(value,0,300)

@@ -1,0 +1,123 @@
+[gd_scene format=3 uid="uid://iqmdrfl7833e"]
+
+[ext_resource type="Script" uid="uid://dx3c0plwxtjdu" path="res://Scenes/TheMole/scene_themole.gd" id="1_2bebo"]
+[ext_resource type="Script" uid="uid://bremgy7rftvbn" path="res://Scripts/TheMole_character_body.gd" id="1_4d7bo"]
+[ext_resource type="Texture2D" uid="uid://b0e062hve6fi2" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Weapons/Hammer/attack/1.png" id="2_2bebo"]
+[ext_resource type="Texture2D" uid="uid://dene43241ydjb" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Weapons/Hammer/attack/2.png" id="3_3scnj"]
+[ext_resource type="Texture2D" uid="uid://clv7d8yq1osjc" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Weapons/Hammer/attack/3.png" id="4_v3nmy"]
+[ext_resource type="Texture2D" uid="uid://op103t6mru4t" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Weapons/Hammer/attack/4.png" id="5_xs6bq"]
+[ext_resource type="Texture2D" uid="uid://lmdhnqbgvo3m" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Weapons/Hammer/attack/5.png" id="6_yfvpv"]
+[ext_resource type="Texture2D" uid="uid://c74d15jnn12wm" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Weapons/Hammer/attack/6.png" id="7_nuk77"]
+[ext_resource type="Texture2D" uid="uid://unnfqb3hp2an" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Weapons/Hammer/attack/7.png" id="8_qjukd"]
+[ext_resource type="Texture2D" uid="uid://cc0ai3t8xcuu6" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Weapons/Hammer/attack/8.png" id="9_y2vpn"]
+[ext_resource type="Texture2D" uid="uid://c88ikkbcxvkgw" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/1.png" id="10_nweyw"]
+[ext_resource type="Texture2D" uid="uid://cxkriju41lj5s" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/2.png" id="11_f0c5l"]
+[ext_resource type="Texture2D" uid="uid://bt4a6p1g65q21" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/3.png" id="12_bj4o2"]
+[ext_resource type="Texture2D" uid="uid://8nf60m7lqeop" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/4.png" id="13_16g1b"]
+[ext_resource type="Texture2D" uid="uid://hurhdkp3yvsb" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/5.png" id="14_v8pfl"]
+[ext_resource type="Texture2D" uid="uid://d01iws5t78qh2" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/7.png" id="15_0vlji"]
+[ext_resource type="Texture2D" uid="uid://c3jjsw01tncnf" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/6.png" id="16_hytbm"]
+[ext_resource type="Texture2D" uid="uid://ddn46hrfykr21" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/8.png" id="17_k28nl"]
+[ext_resource type="Texture2D" uid="uid://isdiqub0neo7" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/10.png" id="18_x20i7"]
+[ext_resource type="Texture2D" uid="uid://csls8gualny2c" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/9.png" id="19_8s1bm"]
+[ext_resource type="Texture2D" uid="uid://cyu2677nptgxv" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/11.png" id="20_glbrk"]
+[ext_resource type="Texture2D" uid="uid://cpw1xwluaieux" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/12.png" id="21_c0rrp"]
+[ext_resource type="Texture2D" uid="uid://bna2q1ugi4xom" path="res://Asset/Castle-Dungeon_Tiles/Sample_Map2.png" id="23_3scnj"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_vyxod"]
+height = 24.0
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_pc4cu"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_3scnj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_v3nmy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_xs6bq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_yfvpv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_nuk77")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_qjukd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_y2vpn")
+}],
+"loop": 1,
+"name": &"Hammer_attack",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_nweyw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_f0c5l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_bj4o2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_16g1b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_v8pfl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_0vlji")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_hytbm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_k28nl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_x20i7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_8s1bm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_glbrk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_c0rrp")
+}],
+"loop": 1,
+"name": &"walking",
+"speed": 5.0
+}]
+
+[node name="TheMole" type="Node2D" unique_id=1808938513]
+script = ExtResource("1_2bebo")
+
+[node name="characterbody_2D" type="CharacterBody2D" parent="." unique_id=1030440124]
+top_level = true
+script = ExtResource("1_4d7bo")
+
+[node name="Sprite2D" type="Sprite2D" parent="characterbody_2D" unique_id=542823430]
+texture = ExtResource("2_2bebo")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="characterbody_2D" unique_id=324876307]
+position = Vector2(3, 3)
+shape = SubResource("CapsuleShape2D_vyxod")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="characterbody_2D" unique_id=791804925]
+sprite_frames = SubResource("SpriteFrames_pc4cu")
+animation = &"Hammer_attack"
+
+[node name="Camera2D" type="Camera2D" parent="characterbody_2D" unique_id=51911833]
+zoom = Vector2(1.335, 1.335)
+
+[node name="SampleMap2" type="Sprite2D" parent="." unique_id=507983474]
+position = Vector2(2, 19)
+texture = ExtResource("23_3scnj")
