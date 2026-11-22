@@ -20,6 +20,9 @@ func _init(_weapon_type: weapontype) -> void:
 		weapontype.BAREHAND:
 			weapon_name = "Les poings"
 			weapon_damage = 60
+		_:
+			weapon_name = "Rien"
+			weapon_damage = 5
 
 
 func display_stat_weapon()-> void :
