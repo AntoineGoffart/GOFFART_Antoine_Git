@@ -1,0 +1,41 @@
+extends CharacterBody2D
+
+@export var speed : int = 1
+func _ready() -> void:
+	pass
+
+func _physics_process(delta: float) -> void:
+	#Regarde vers la souris
+	look_at(get_global_mouse_position()) 
+	#Déplacement du personnage
+	move_theMole(delta) 
+	#Animation de marche et d'attaque
+	walk_animation(delta)
+	attack_animation()
+
+
+	#Collision avec les autres sprites
+	move_and_collide(Vector2())
+
+	#Permet de bouger le character avec ZQSD
+func move_theMole(delta : float) -> Vector2:
+	if (Input.is_action_pressed("ui_left")):
+		position += Vector2(-1,0) * speed 
+	if (Input.is_action_pressed("ui_right")):
+		position += Vector2(1,0) * speed
+	if (Input.is_action_pressed("ui_up")):
+		position += Vector2(0,-1) * speed
+	if (Input.is_action_pressed("ui_down")):
+		position += Vector2(0,1) * speed
+	return position
+	
+	#Animation de marche
+func walk_animation(delta : float)-> void:
+	var velocity : Vector2 = move_theMole(delta)
+	if velocity != move_theMole(delta):
+		$AnimatedSprite2D.play("walking")
+	#Animation d'attaque au marteau
+func attack_animation()-> void:
+	if (Input.is_action_pressed("Attack")):
+		$AnimatedSprite2D.play("Hammer_attack")
+	
