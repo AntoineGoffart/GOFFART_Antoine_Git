@@ -4,7 +4,6 @@
 [ext_resource type="PackedScene" uid="uid://do5dlwftm16oy" path="res://Scenes/Meatboy/Meatboy.tscn" id="2_15kh8"]
 [ext_resource type="PackedScene" uid="uid://cen8j04v08wwu" path="res://Scenes/Brutus/Brutus.tscn" id="3_viu5a"]
 [ext_resource type="PackedScene" uid="uid://iqmdrfl7833e" path="res://Scenes/TheMole/TheMole.tscn" id="4_15kh8"]
-[ext_resource type="PackedScene" uid="uid://cjbgyovalexxc" path="res://Scenes/hud.tscn" id="10_mai8y"]
 [ext_resource type="Texture2D" uid="uid://b4oqn4q3e2ixx" path="res://Asset/Castle-Dungeon_Tiles/Individual_Tiles/A7.png" id="25_5w0f0"]
 [ext_resource type="Script" uid="uid://j3q4vwsu4gpb" path="res://Scripts/wall2_character_body_2d.gd" id="26_v1fg3"]
 [ext_resource type="Texture2D" uid="uid://d3bbuv1kot26n" path="res://Asset/Castle-Dungeon_Tiles/Individual_Tiles/D1.png" id="27_wrtin"]
@@ -2995,10 +2994,4 @@ texture = ExtResource("29_vtohw")
 position = Vector2(49, 324)
 
 [node name="TheMole" parent="." unique_id=1808938513 instance=ExtResource("4_15kh8")]
-position = Vector2(93, 195)
-
-[node name="HUD" parent="." unique_id=1642782937 instance=ExtResource("10_mai8y")]
-offset_left = 59.0
-offset_top = 17.0
-offset_right = 59.0
-offset_bottom = 17.0
+position = Vector2(88, 274)
