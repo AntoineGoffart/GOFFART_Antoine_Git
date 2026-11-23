@@ -8,7 +8,8 @@ extends Node2D
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	#spawn_TheMole()
-	$TheMole.life.connect($HUD.update_label_life)
+	$TheMole.life.connect($TheMole/CanvasLayer/HUD.update_label_life)
+	$TheMole.weapon_used.connect($TheMole/CanvasLayer/HUD.update_label_weapon)
 	for i in range(5):
 		spawn_Meatboy()  #Fait apparaitre 5 Meatboy
 	spawn_Brutus()   #Fait apparaitre Brutus

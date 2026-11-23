@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://c8g8k1acn02nb" path="res://Scenes/Meatboy/scene_meatboy.gd" id="1_ja20v"]
 [ext_resource type="Script" uid="uid://cwchyew5cs0w" path="res://Scenes/Meatboy/Meatboy_character_body2d.gd" id="2_gvbvy"]
 [ext_resource type="Texture2D" uid="uid://bmhgkgocbotev" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Enemies/Knight_big/charge/1.png" id="2_t0i68"]
+[ext_resource type="PackedScene" uid="uid://cjbgyovalexxc" path="res://Scenes/hud.tscn" id="4_kjjot"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ii3l2"]
 
@@ -17,3 +18,5 @@ shape = SubResource("CapsuleShape2D_ii3l2")
 
 [node name="red_character_Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=987005567]
 texture = ExtResource("2_t0i68")
+
+[node name="HUD" parent="." unique_id=1642782937 instance=ExtResource("4_kjjot")]

@@ -13,9 +13,9 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	# patrouille de haut en bas et effectue une rotation
 	position += Vector2(0,2) * speed * delta
-	if global_position.y > 620 : 
+	if global_position.y > 630 : 
 		speed = -50
 		rotation = -90
-	if global_position.y <35 : 
+	if global_position.y <25 : 
 		speed = 50
 		rotation = 90
