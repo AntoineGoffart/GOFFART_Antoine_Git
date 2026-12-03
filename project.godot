@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="GOFFART_Antoine_Project"
-run/main_scene="uid://bpak0dq1l0kd2"
+run/main_scene="uid://d3nvs7ofep15o"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 

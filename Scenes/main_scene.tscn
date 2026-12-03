@@ -4,6 +4,8 @@
 [ext_resource type="PackedScene" uid="uid://do5dlwftm16oy" path="res://Scenes/Meatboy/Meatboy.tscn" id="2_15kh8"]
 [ext_resource type="PackedScene" uid="uid://cen8j04v08wwu" path="res://Scenes/Brutus/Brutus.tscn" id="3_viu5a"]
 [ext_resource type="PackedScene" uid="uid://iqmdrfl7833e" path="res://Scenes/TheMole/TheMole.tscn" id="4_15kh8"]
+[ext_resource type="Texture2D" uid="uid://prnnj0lo1ega" path="res://Asset/Castle-Dungeon_Tiles/Individual_Tiles/B5.png" id="10_mai8y"]
+[ext_resource type="Texture2D" uid="uid://cv6kg2y1185xb" path="res://Asset/Castle-Dungeon_Tiles/Individual_Tiles/B9.png" id="11_76v2p"]
 [ext_resource type="Texture2D" uid="uid://b4oqn4q3e2ixx" path="res://Asset/Castle-Dungeon_Tiles/Individual_Tiles/A7.png" id="25_5w0f0"]
 [ext_resource type="Script" uid="uid://j3q4vwsu4gpb" path="res://Scripts/wall2_character_body_2d.gd" id="26_v1fg3"]
 [ext_resource type="Texture2D" uid="uid://d3bbuv1kot26n" path="res://Asset/Castle-Dungeon_Tiles/Individual_Tiles/D1.png" id="27_wrtin"]
@@ -1438,6 +1440,7 @@ scale = Vector2(0.9199959, -0.97448575)
 shape = SubResource("RectangleShape2D_5v3e5")
 
 [node name="wall_door" type="Node2D" parent="." unique_id=1752638421]
+top_level = true
 
 [node name="Wall_2_CharacterBody2D" type="CharacterBody2D" parent="wall_door" unique_id=1851175693 node_paths=PackedStringArray("marker_wall")]
 position = Vector2(246, 171)
@@ -1539,8 +1542,25 @@ position = Vector2(246, 634)
 rotation = 1.5707964
 scale = Vector2(4.615, 1)
 
-[node name="Ground_tiles" type="Node2D" parent="." unique_id=1450043781]
+[node name="BlackScreen" type="ColorRect" parent="." unique_id=56129947]
 show_behind_parent = true
+offset_left = -2572.0
+offset_top = -1549.0
+offset_right = -2532.0
+offset_bottom = -1509.0
+scale = Vector2(194.22261, 103.5461)
+color = Color(0, 0, 0, 1)
+
+[node name="B5" type="Sprite2D" parent="." unique_id=1985695198]
+position = Vector2(-72, -2)
+rotation = -1.5707964
+texture = ExtResource("10_mai8y")
+
+[node name="B9" type="Sprite2D" parent="." unique_id=638846282]
+position = Vector2(-13, -42)
+texture = ExtResource("11_76v2p")
+
+[node name="Ground_tiles" type="Node2D" parent="." unique_id=1450043781]
 
 [node name="ground_tiles" type="Node2D" parent="Ground_tiles" unique_id=198374223]
 show_behind_parent = true
@@ -2990,8 +3010,4 @@ texture = ExtResource("29_vtohw")
 position = Vector2(1104, 465)
 texture = ExtResource("29_vtohw")
 
-[node name="Marker2D" type="Marker2D" parent="." unique_id=1875996482]
-position = Vector2(49, 324)
-
 [node name="TheMole" parent="." unique_id=1808938513 instance=ExtResource("4_15kh8")]
-position = Vector2(88, 274)

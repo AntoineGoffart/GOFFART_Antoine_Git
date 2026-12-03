@@ -23,6 +23,8 @@
 [ext_resource type="Texture2D" uid="uid://csls8gualny2c" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/9.png" id="19_8s1bm"]
 [ext_resource type="Texture2D" uid="uid://cyu2677nptgxv" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/11.png" id="20_glbrk"]
 [ext_resource type="Texture2D" uid="uid://cpw1xwluaieux" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/12.png" id="21_c0rrp"]
+[ext_resource type="Script" uid="uid://co3ofwev6exna" path="res://Scenes/TheMole/TheMoleHUD.gd" id="24_v3nmy"]
+[ext_resource type="Script" uid="uid://cg2uvmiahlryj" path="res://Scenes/TheMole/TheMole_label_attack.gd" id="25_xs6bq"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_vyxod"]
 height = 24.0
@@ -51,7 +53,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("9_y2vpn")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"Hammer_attack",
 "speed": 5.0
 }, {
@@ -92,7 +94,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("21_c0rrp")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"walking",
 "speed": 5.0
 }]
@@ -102,6 +104,7 @@ script = ExtResource("1_2bebo")
 
 [node name="characterbody_2D" type="CharacterBody2D" parent="." unique_id=1030440124]
 top_level = true
+position = Vector2(45, 183)
 script = ExtResource("1_4d7bo")
 
 [node name="Sprite2D" type="Sprite2D" parent="characterbody_2D" unique_id=542823430]
@@ -115,9 +118,20 @@ position = Vector2(3, 3)
 shape = SubResource("CapsuleShape2D_vyxod")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="characterbody_2D" unique_id=791804925]
+show_behind_parent = true
 sprite_frames = SubResource("SpriteFrames_pc4cu")
-animation = &"Hammer_attack"
+animation = &"walking"
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1450238005]
 
 [node name="HUD" parent="CanvasLayer" unique_id=1642782937 instance=ExtResource("4_3scnj")]
+script = ExtResource("24_v3nmy")
+
+[node name="Label_Attack" type="Label" parent="CanvasLayer/HUD" unique_id=872484699]
+layout_mode = 0
+offset_left = 106.0
+offset_top = 143.0
+offset_right = 227.0
+offset_bottom = 166.0
+text = "Attack damage"
+script = ExtResource("25_xs6bq")

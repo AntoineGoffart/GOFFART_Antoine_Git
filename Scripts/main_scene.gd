@@ -4,12 +4,14 @@ extends Node2D
 # Variables pour exporter les scenes dans l'inspecteur pour la fonction spawn"
 @export var Meatboy_scene : PackedScene
 @export var Brutus_scene : PackedScene
+@onready var the_mole: Node2D = $TheMole
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	#spawn_TheMole()
-	$TheMole.life.connect($TheMole/CanvasLayer/HUD.update_label_life)
-	$TheMole.weapon_used.connect($TheMole/CanvasLayer/HUD.update_label_weapon)
+	#$TheMole.TheMole.life.connect($TheMole/CanvasLayer/HUD.update_label_life)
+	#$TheMole.TheMole.weapon_used.connect($TheMole/CanvasLayer/HUD.update_label_weapon)
+
+	
 	for i in range(5):
 		spawn_Meatboy()  #Fait apparaitre 5 Meatboy
 	spawn_Brutus()   #Fait apparaitre Brutus

@@ -11,7 +11,7 @@ func on_button_pressed()-> void:
 	
 func update_label_life(value : int)-> void:
 	label_life.text = "Vie = %d" % value
-	
+
 func update_label_weapon(weapon)-> void:
 	label_weapon.text = "Arme actuelle = %s" % weapon
 

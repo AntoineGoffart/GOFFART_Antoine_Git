@@ -2,7 +2,7 @@ extends Node2D
 
 var speed = 50
 var sword: weapon = weapon.new(weapon.weapontype.SWORD)
-var Brutus: character = character.new("Brutus", 300,300, sword)
+var Brutus: brutus = brutus.new("Brutus", 300, 300, sword)
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -11,8 +11,11 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
+	Brutus.life.emit(Brutus.current_health)
+	Brutus.weapon_used.emit(sword.weapon_name)
+	
+		# patrouille de haut en bas
 	position += Vector2(0,2) * speed * delta
-	# patrouille de haut en bas
 	if global_position.y > 630 : 
 		speed = -50
 		rotation = -90

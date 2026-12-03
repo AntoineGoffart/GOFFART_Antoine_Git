@@ -1,6 +1,8 @@
 class_name character
+extends RefCounted
 
-
+signal life(actual_life : int)
+signal weapon_used(actual_weapon : String)
 
 #Les variables
 var equiped_weapon = weapon
