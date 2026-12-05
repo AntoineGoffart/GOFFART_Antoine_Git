@@ -1,26 +1,22 @@
 [gd_scene format=3 uid="uid://cen8j04v08wwu"]
 
 [ext_resource type="Script" uid="uid://bme31we524lo1" path="res://Scenes/Brutus/scene_brutus.gd" id="1_0wj5p"]
-[ext_resource type="Script" uid="uid://ctv81aiehjedr" path="res://Scenes/Brutus/brutus_characterbody2d.gd" id="2_0wj5p"]
 [ext_resource type="Texture2D" uid="uid://cxdxqn0oiygm6" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Enemies/Test_gopnik/Attack_1/6.png" id="2_rnari"]
 [ext_resource type="PackedScene" uid="uid://cjbgyovalexxc" path="res://Scenes/hud.tscn" id="4_pdyhf"]
 [ext_resource type="Script" uid="uid://dfsqpd8atlnnw" path="res://Scenes/Brutus/BrutusHUD.gd" id="5_2wbh4"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_telhl"]
 
-[node name="Brutus" type="Node2D" unique_id=1860013657]
+[node name="Brutus" type="Area2D" unique_id=1392070504]
 script = ExtResource("1_0wj5p")
-
-[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1442657992]
-script = ExtResource("2_0wj5p")
-
-[node name="purple_character_Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=1739405447]
-texture = ExtResource("2_rnari")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1582404098]
-position = Vector2(1, 1)
-shape = SubResource("CapsuleShape2D_telhl")
 
 [node name="HUD" parent="." unique_id=1642782937 instance=ExtResource("4_pdyhf")]
 scale = Vector2(0.6399995, 0.5124608)
 script = ExtResource("5_2wbh4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1582404098]
+position = Vector2(1, 1)
+shape = SubResource("CapsuleShape2D_telhl")
+
+[node name="purple_character_Sprite2D" type="Sprite2D" parent="." unique_id=1739405447]
+texture = ExtResource("2_rnari")

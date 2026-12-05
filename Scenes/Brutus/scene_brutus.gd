@@ -1,4 +1,5 @@
-extends Node2D
+extends Area2D
+class_name brutus
 
 @export var speed = 50
 var sword: weapon = weapon.new(weapon.weapontype.SWORD)
@@ -22,3 +23,15 @@ func _process(delta: float) -> void:
 	if global_position.y <25 : 
 		speed = 50
 		rotation = 90
+		
+func on_being_catched(instanceID: int):
+	# On vérifie si la goutte qui est à l'origine de la collision est bien NOUS
+	if (get_instance_id() != instanceID):
+		return
+		
+	set_physics_process(false)
+	visible = false
+
+	queue_free()
+	get_tree().paused = true
+	print("Niveau terminé")

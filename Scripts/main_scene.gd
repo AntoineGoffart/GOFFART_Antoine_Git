@@ -22,7 +22,8 @@ func _ready() -> void:
 	for child in get_children():
 		if (child is meatboy):
 			$TheMole/characterbody_2D/Damage_area.on_collision_entered.connect(child.on_being_catched)
-			print("Touché")
+		if (child is brutus):
+			$TheMole/characterbody_2D/Damage_area.on_collision_entered.connect(child.on_being_catched)
 
 func _process(delta: float) -> void:
 	pass
@@ -49,4 +50,5 @@ func spawn_Brutus():
 	Brutus.position = Brutus_spawn_location.position
 	
 	add_child(Brutus)
+	
 	
