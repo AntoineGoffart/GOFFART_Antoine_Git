@@ -23,4 +23,3 @@ func amount_attack(amount_damage : int) -> void:
 	if (Input.is_action_just_pressed("Attack")):
 		print(char_name, " a fait ", amount_damage, " point de dégat")
 		
-	var amount_crit : int = amount_damage * 2   #Variable pas encore implantée

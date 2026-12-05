@@ -3011,3 +3011,7 @@ position = Vector2(1104, 465)
 texture = ExtResource("29_vtohw")
 
 [node name="TheMole" parent="." unique_id=1808938513 instance=ExtResource("4_15kh8")]
+position = Vector2(-1, 0)
+
+[node name="Meatboy" parent="." unique_id=1682016282 instance=ExtResource("2_15kh8")]
+position = Vector2(111, 347)

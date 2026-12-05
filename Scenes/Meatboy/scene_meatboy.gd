@@ -4,6 +4,7 @@ var speed = 50
 var knife: weapon = weapon.new(weapon.weapontype.KNIFE)
 var Meatboy : meatboy = meatboy.new("meatboy", 50, 50, knife)
 
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	Meatboy.display_stat()
@@ -22,3 +23,13 @@ func _process(delta: float) -> void:
 	if global_position.y <25 : 
 		speed = 50
 		global_rotation = 90
+		
+	
+func when_touched_by_character(InstanceID : int)-> void : 
+	if (get_instance_id() != InstanceID):
+		return
+		
+	set_physics_process(false)
+	visible = false
+	
+	queue_free()

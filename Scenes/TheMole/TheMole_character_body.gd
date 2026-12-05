@@ -1,7 +1,6 @@
 extends CharacterBody2D
 
 
-@onready var damage_area: Sprite2D = $DamageArea
 
 # Variable exportée
 @export var speed : int = 50
@@ -21,7 +20,7 @@ func _physics_process(delta: float) -> void:
 
 	#Collision avec les autres sprites
 	move_and_collide(Vector2())
-
+	
 	#Permet de bouger le character avec ZQSD
 func move_theMole(delta : float) -> Vector2:
 	if (Input.is_action_pressed("ui_left")):
