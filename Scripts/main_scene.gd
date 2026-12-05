@@ -5,7 +5,7 @@ extends Node2D
 @export var Meatboy_scene : PackedScene
 @export var Brutus_scene : PackedScene
 
-
+var TheMole : themole
 
 
 
@@ -22,7 +22,7 @@ func _ready() -> void:
 	for child in get_children():
 		if (child is meatboy):
 			$TheMole/characterbody_2D/Damage_area.on_collision_entered.connect(child.on_being_catched)
-		if (child is brutus):
+		if (child is brutus) :
 			$TheMole/characterbody_2D/Damage_area.on_collision_entered.connect(child.on_being_catched)
 
 func _process(delta: float) -> void:

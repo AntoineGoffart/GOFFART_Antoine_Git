@@ -128,6 +128,7 @@ sprite_frames = SubResource("SpriteFrames_pc4cu")
 animation = &"Hammer_attack"
 
 [node name="Damage_area" type="Area2D" parent="characterbody_2D" unique_id=1728091969]
+monitoring = false
 script = ExtResource("4_wevfw")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="characterbody_2D/Damage_area" unique_id=1521194872]
