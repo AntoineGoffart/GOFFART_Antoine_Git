@@ -27,12 +27,3 @@ offset_right = 69.0
 offset_bottom = 52.0
 scale = Vector2(1.8000021, 1.4399996)
 text = "Weapon"
-
-[node name="HealPotion_Button" type="Button" parent="." unique_id=1257949325]
-layout_mode = 0
-offset_left = 43.0
-offset_top = 63.0
-offset_right = 141.0
-offset_bottom = 94.0
-scale = Vector2(1.1900868, 1.0126089)
-text = "Heal Potion"

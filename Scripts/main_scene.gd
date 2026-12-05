@@ -6,6 +6,7 @@ extends Node2D
 @export var Brutus_scene : PackedScene
 
 var TheMole : themole
+@onready var label_finish: Label = $CanvasLayer/HUD/Label_finish
 
 
 
@@ -24,9 +25,9 @@ func _ready() -> void:
 			$TheMole/characterbody_2D/Damage_area.on_collision_entered.connect(child.on_being_catched)
 		if (child is brutus) :
 			$TheMole/characterbody_2D/Damage_area.on_collision_entered.connect(child.on_being_catched)
-
 func _process(delta: float) -> void:
 	pass
+
 
 func spawn_Meatboy():
 	# Create a new instance of the Mob scene.

@@ -5,12 +5,11 @@ class_name brutus
 var sword: weapon = weapon.new(weapon.weapontype.SWORD)
 var Brutus: character = character.new("Brutus", 300, 300, sword)
 
-# Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	Brutus.display_stat()
 
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
+
 func _process(delta: float) -> void:
 	Brutus.life.emit(Brutus.current_health)
 	Brutus.weapon_used.emit(sword.weapon_name)
@@ -25,7 +24,7 @@ func _process(delta: float) -> void:
 		rotation = 90
 		
 func on_being_catched(instanceID: int):
-	# On vérifie si la goutte qui est à l'origine de la collision est bien NOUS
+	# Identifie l'id en contact pour l'associer au signal on_collision_entered
 	if (get_instance_id() != instanceID):
 		return
 		

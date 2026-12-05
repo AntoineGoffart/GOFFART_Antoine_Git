@@ -27,7 +27,7 @@ func _process(delta: float) -> void:
 
 
 func on_being_catched(instanceID: int):
-	# On vérifie si la goutte qui est à l'origine de la collision est bien NOUS
+	# Identifie l'id en contact pour l'associer au signal on_collision_entered
 	if (get_instance_id() != instanceID):
 		return
 		
