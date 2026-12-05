@@ -5,10 +5,7 @@ extends Node2D
 @export var Meatboy_scene : PackedScene
 @export var Brutus_scene : PackedScene
 
-@onready var the_mole: Node2D = $TheMole
-@onready var wall_door: Node2D = $wall_door
-@onready var collision_shape_2d: CollisionShape2D = $wall_door/Wall_2_CharacterBody2D/CollisionShape2D
-@onready var Meatboy: Node2D = $Meatboy
+
 
 
 
@@ -20,9 +17,13 @@ func _ready() -> void:
 	spawn_Brutus()   #Fait apparaitre Brutus
 	print("Il y a 5 Meatboy")
 	
-	the_mole.area_detected.connect(Meatboy.when_touched_by_character)
+	# On parcourt tous les enfants de la scène pour connecter les signaux 
+	# vers et depuis les gouttes
+	for child in get_children():
+		if (child is meatboy):
+			$TheMole/characterbody_2D/Damage_area.on_collision_entered.connect(child.on_being_catched)
+			print("Touché")
 
-	
 func _process(delta: float) -> void:
 	pass
 

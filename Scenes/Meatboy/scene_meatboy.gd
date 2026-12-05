@@ -1,8 +1,9 @@
-extends Node2D
+extends Area2D
+class_name meatboy
 
-var speed = 50
+@export var speed = 50
 var knife: weapon = weapon.new(weapon.weapontype.KNIFE)
-var Meatboy : meatboy = meatboy.new("meatboy", 50, 50, knife)
+var Meatboy : character = character.new("meatboy", 50, 50, knife)
 
 
 # Called when the node enters the scene tree for the first time.
@@ -23,13 +24,14 @@ func _process(delta: float) -> void:
 	if global_position.y <25 : 
 		speed = 50
 		global_rotation = 90
-		
-	
-func when_touched_by_character(InstanceID : int)-> void : 
-	if (get_instance_id() != InstanceID):
+
+
+func on_being_catched(instanceID: int):
+	# On vérifie si la goutte qui est à l'origine de la collision est bien NOUS
+	if (get_instance_id() != instanceID):
 		return
 		
 	set_physics_process(false)
 	visible = false
-	
+
 	queue_free()

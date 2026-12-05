@@ -1,8 +1,8 @@
 extends Node2D
 
-var speed = 50
+@export var speed = 50
 var sword: weapon = weapon.new(weapon.weapontype.SWORD)
-var Brutus: brutus = brutus.new("Brutus", 300, 300, sword)
+var Brutus: character = character.new("Brutus", 300, 300, sword)
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

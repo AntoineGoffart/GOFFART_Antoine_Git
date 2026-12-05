@@ -6,6 +6,7 @@ extends CharacterBody2D
 @export var speed : int = 50
 
 
+
 func _ready() -> void:
 	pass
 
@@ -42,4 +43,5 @@ func walk_animation(delta : float)-> void:
 func attack_animation()-> void:
 	if (Input.is_action_pressed("Attack")):
 		$AnimatedSprite2D.play("Hammer_attack")
+
 	

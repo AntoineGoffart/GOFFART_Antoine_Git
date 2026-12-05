@@ -4,7 +4,7 @@
 [ext_resource type="Script" uid="uid://ctv81aiehjedr" path="res://Scenes/Brutus/brutus_characterbody2d.gd" id="2_0wj5p"]
 [ext_resource type="Texture2D" uid="uid://cxdxqn0oiygm6" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Enemies/Test_gopnik/Attack_1/6.png" id="2_rnari"]
 [ext_resource type="PackedScene" uid="uid://cjbgyovalexxc" path="res://Scenes/hud.tscn" id="4_pdyhf"]
-[ext_resource type="Script" uid="uid://dfsqpd8atlnnw" path="res://Scenes/BrutusHUD.gd" id="5_2wbh4"]
+[ext_resource type="Script" uid="uid://dfsqpd8atlnnw" path="res://Scenes/Brutus/BrutusHUD.gd" id="5_2wbh4"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_telhl"]
 
