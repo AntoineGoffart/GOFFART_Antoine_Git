@@ -3,6 +3,7 @@ extends RefCounted
 
 signal life(actual_life : int)
 signal weapon_used(actual_weapon : String)
+signal name(actual_name : String)
 
 #Les variables
 var equiped_weapon = weapon

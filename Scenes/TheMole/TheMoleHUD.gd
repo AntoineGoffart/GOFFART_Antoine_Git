@@ -8,6 +8,7 @@ extends main_hud
 func _ready() -> void:
 	$"../..".TheMole.life.connect($".".update_label_life)
 	$"../..".TheMole.weapon_used.connect($".".update_label_weapon)
+	$"../..".TheMole.name.connect($".".update_name)
 	display_label_finish(true)
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:

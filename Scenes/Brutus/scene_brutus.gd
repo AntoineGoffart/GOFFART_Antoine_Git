@@ -13,6 +13,7 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	Brutus.life.emit(Brutus.current_health)
 	Brutus.weapon_used.emit(sword.weapon_name)
+	Brutus.name.emit(Brutus.char_name)
 	
 		# patrouille de haut en bas
 	position += Vector2(0,2) * speed * delta

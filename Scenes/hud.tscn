@@ -11,19 +11,30 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_e0onf")
 
+[node name="Label_name" type="Label" parent="." unique_id=1631340040]
+layout_mode = 0
+offset_left = 43.0
+offset_top = 1.0
+offset_right = 112.0
+offset_bottom = 35.0
+theme_override_font_sizes/font_size = 24
+text = "Name"
+
 [node name="Label_life" type="Label" parent="." unique_id=1758128663]
 layout_mode = 0
 offset_left = 43.0
+offset_top = 29.0
 offset_right = 69.0
-offset_bottom = 23.0
-scale = Vector2(1.8000021, 1.4399996)
+offset_bottom = 52.0
+theme_override_font_sizes/font_size = 24
 text = "PV"
 
 [node name="Label_weapon" type="Label" parent="." unique_id=1832964422]
 layout_mode = 0
-offset_left = 43.000004
-offset_top = 29.0
-offset_right = 69.0
-offset_bottom = 52.0
-scale = Vector2(1.8000021, 1.4399996)
+offset_left = 46.0
+offset_top = 58.0
+offset_right = 141.0
+offset_bottom = 92.0
+scale = Vector2(0.9951418, 1)
+theme_override_font_sizes/font_size = 24
 text = "Weapon"

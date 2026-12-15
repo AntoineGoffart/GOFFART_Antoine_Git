@@ -15,6 +15,7 @@ func _process(delta: float) -> void:
 	#Renvoie le signal de la vie et l'arme utilisée dans le HUD de Themole
 	TheMole.life.emit(TheMole.current_health)
 	TheMole.weapon_used.emit(Marteau.weapon_name)
+	TheMole.name.emit(TheMole.char_name)
 
 	#Apelle la fonction heal du character TheMole avec le clic droit de la souris
 	heal(30)
