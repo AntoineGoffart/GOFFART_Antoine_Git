@@ -5,9 +5,13 @@ extends Node2D
 @export var Meatboy_scene : PackedScene
 @export var Brutus_scene : PackedScene
 
-var TheMole : themole
-@onready var label_finish: Label = $CanvasLayer/HUD/Label_finish
+# Array pour récuperer le nombre d'instance de meatboy créée par la func spawn_meatboy
+var Enemy_array : Array[PackedScene]
+# Signal pour indiquer le nombre de Meatboy présent dans la scène dans le HUD
+signal number_of_meatboy(number : int)
 
+
+var TheMole : themole
 
 
 # Called when the node enters the scene tree for the first time.
@@ -15,16 +19,23 @@ func _ready() -> void:
 	#Spawn les 5 Meatboy et 1 Brutus
 	for i in range(5):
 		spawn_Meatboy()  #Fait apparaitre 5 Meatboy
+		get_number_of_meatboy() 
 	spawn_Brutus()   #Fait apparaitre Brutus
-	print("Il y a 5 Meatboy")
+	# Print le nombre de meatboy présent dans la scène
+	print("Il y a : ", Enemy_array.count(Meatboy_scene)," meatboy")
+	
+	# Créée une variable afin d'obtenir un int = nombre de meatboy présent et l'envoyer en tant que signal
+	var meatboy_number : int = Enemy_array.count(Meatboy_scene)
+	print(meatboy_number)
+	number_of_meatboy.emit(meatboy_number)
 	
 	# On parcourt tous les enfants de la scène pour connecter les signaux 
-	# vers et depuis les gouttes
 	for child in get_children():
 		if (child is meatboy):
 			$TheMole/characterbody_2D/Damage_area.on_collision_entered.connect(child.on_being_catched)
 		if (child is brutus) :
 			$TheMole/characterbody_2D/Damage_area.on_collision_entered.connect(child.on_being_catched)
+			
 func _process(delta: float) -> void:
 	pass
 
@@ -51,5 +62,8 @@ func spawn_Brutus():
 	Brutus.position = Brutus_spawn_location.position
 	
 	add_child(Brutus)
-	
-	
+
+# Créée un Array avec le nombre de Meatboy présent dans la scène	
+func get_number_of_meatboy()-> void : 
+		Enemy_array.append(Meatboy_scene)
+		Enemy_array.count(Meatboy_scene)

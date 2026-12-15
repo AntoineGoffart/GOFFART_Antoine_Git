@@ -34,5 +34,4 @@ func on_being_catched(instanceID: int):
 		
 	set_physics_process(false)
 	visible = false
-
 	queue_free()

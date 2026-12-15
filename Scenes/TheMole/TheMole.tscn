@@ -25,7 +25,6 @@
 [ext_resource type="Texture2D" uid="uid://cyu2677nptgxv" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/11.png" id="20_glbrk"]
 [ext_resource type="Texture2D" uid="uid://cpw1xwluaieux" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/12.png" id="21_c0rrp"]
 [ext_resource type="Script" uid="uid://co3ofwev6exna" path="res://Scenes/TheMole/TheMoleHUD.gd" id="24_v3nmy"]
-[ext_resource type="Script" uid="uid://cg2uvmiahlryj" path="res://Scenes/TheMole/TheMole_label_attack.gd" id="25_xs6bq"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_vyxod"]
 height = 24.0
@@ -126,6 +125,7 @@ shape = SubResource("CapsuleShape2D_vyxod")
 show_behind_parent = true
 sprite_frames = SubResource("SpriteFrames_pc4cu")
 animation = &"Hammer_attack"
+frame = 6
 
 [node name="Damage_area" type="Area2D" parent="characterbody_2D" unique_id=1728091969]
 monitoring = false
@@ -138,15 +138,14 @@ shape = SubResource("CapsuleShape2D_5v3e5")
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1450238005]
 
 [node name="HUD" parent="CanvasLayer" unique_id=1642782937 instance=ExtResource("4_3scnj")]
+offset_left = 1.0
+offset_right = 1.0
 script = ExtResource("24_v3nmy")
 
-[node name="Label_finish" type="Label" parent="CanvasLayer/HUD" unique_id=872484699]
-visible = false
+[node name="Kill_count" type="Label" parent="CanvasLayer/HUD" unique_id=1082284543]
 layout_mode = 0
-offset_left = 34.0
-offset_top = 223.0
-offset_right = 445.0
-offset_bottom = 260.0
-theme_override_font_sizes/font_size = 27
-text = "Congratulation, Level finished ! "
-script = ExtResource("25_xs6bq")
+offset_left = 46.0
+offset_top = 593.0
+offset_right = 117.0
+offset_bottom = 616.0
+text = "KillCount"

@@ -5,6 +5,7 @@ class_name brutus
 var sword: weapon = weapon.new(weapon.weapontype.SWORD)
 var Brutus: character = character.new("Brutus", 300, 300, sword)
 
+
 func _ready() -> void:
 	Brutus.display_stat()
 
@@ -32,6 +33,7 @@ func on_being_catched(instanceID: int):
 	set_physics_process(false)
 	visible = false
 
+	
 	queue_free()
 	get_tree().paused = true
 	print("Niveau terminé")
