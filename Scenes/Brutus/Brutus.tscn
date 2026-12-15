@@ -1,12 +1,22 @@
 [gd_scene format=3 uid="uid://cen8j04v08wwu"]
 
 [ext_resource type="Script" uid="uid://bme31we524lo1" path="res://Scenes/Brutus/scene_brutus.gd" id="1_0wj5p"]
+[ext_resource type="PackedScene" uid="uid://de4yfd2ol7mb7" path="res://Scenes/level_finished.tscn" id="2_2wbh4"]
 [ext_resource type="Texture2D" uid="uid://cxdxqn0oiygm6" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Enemies/Test_gopnik/Attack_1/6.png" id="2_rnari"]
+[ext_resource type="PackedScene" uid="uid://cjbgyovalexxc" path="res://Scenes/hud.tscn" id="3_0wj5p"]
+[ext_resource type="Script" uid="uid://dfsqpd8atlnnw" path="res://Scenes/Brutus/BrutusHUD.gd" id="4_pdyhf"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_telhl"]
 
 [node name="Brutus" type="Area2D" unique_id=1392070504]
 script = ExtResource("1_0wj5p")
+scene_level_finished = ExtResource("2_2wbh4")
+
+[node name="HUD" parent="." unique_id=1642782937 instance=ExtResource("3_0wj5p")]
+offset_transform_enabled = true
+offset_transform_scale = Vector2(0.5871216, 0.44000024)
+offset_transform_rotation = -1.5707964
+script = ExtResource("4_pdyhf")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1582404098]
 position = Vector2(1, 1)

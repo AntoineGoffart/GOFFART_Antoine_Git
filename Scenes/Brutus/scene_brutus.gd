@@ -2,6 +2,8 @@ extends Area2D
 class_name brutus
 
 @export var speed = 50
+@export var scene_level_finished : PackedScene
+
 var sword: weapon = weapon.new(weapon.weapontype.SWORD)
 var Brutus: character = character.new("Brutus", 300, 300, sword)
 
@@ -35,5 +37,5 @@ func on_being_catched(instanceID: int):
 
 	
 	queue_free()
-	get_tree().paused = true
+	get_tree().change_scene_to_packed(scene_level_finished)
 	print("Niveau terminé")

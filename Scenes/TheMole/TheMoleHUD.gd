@@ -18,4 +18,4 @@ func _process(delta: float) -> void:
 	pass
 
 func meatboy_count(value : int)-> void:
-	kill_count.text = "%d" % value
+	kill_count.text = "meatboy : %d" % value
