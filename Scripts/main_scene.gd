@@ -26,7 +26,6 @@ func _ready() -> void:
 	
 	# Créée une variable afin d'obtenir un int = nombre de meatboy présent et l'envoyer en tant que signal
 	var meatboy_number : int = Enemy_array.count(Meatboy_scene)
-	print(meatboy_number)
 	number_of_meatboy.emit(meatboy_number)
 	
 	# On parcourt tous les enfants de la scène pour connecter les signaux 

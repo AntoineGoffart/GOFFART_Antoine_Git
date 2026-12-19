@@ -6,6 +6,18 @@
 [ext_resource type="PackedScene" uid="uid://iqmdrfl7833e" path="res://Scenes/TheMole/TheMole.tscn" id="4_15kh8"]
 [ext_resource type="Texture2D" uid="uid://prnnj0lo1ega" path="res://Asset/Castle-Dungeon_Tiles/Individual_Tiles/B5.png" id="10_mai8y"]
 [ext_resource type="Texture2D" uid="uid://cv6kg2y1185xb" path="res://Asset/Castle-Dungeon_Tiles/Individual_Tiles/B9.png" id="11_76v2p"]
+[ext_resource type="Texture2D" uid="uid://c83gn2uisipwe" path="res://Asset/Castle-Dungeon_Tiles/Individual_Tiles/C7.png" id="12_drdnd"]
+[ext_resource type="Texture2D" uid="uid://hpmeut5oo2tv" path="res://Asset/Castle-Dungeon_Tiles/Individual_Tiles/I12.png" id="13_7ewk0"]
+[ext_resource type="Texture2D" uid="uid://dq0xvq7stlson" path="res://Asset/Castle-Dungeon_Tiles/Individual_Tiles/I13.png" id="14_lhp3t"]
+[ext_resource type="Texture2D" uid="uid://e35u21eqf4by" path="res://Asset/Castle-Dungeon_Tiles/Individual_Tiles/L10.png" id="15_gnsmo"]
+[ext_resource type="Texture2D" uid="uid://puathq5sikxp" path="res://Asset/Castle-Dungeon_Tiles/Individual_Tiles/M10.png" id="16_psl12"]
+[ext_resource type="Texture2D" uid="uid://bwipn88042pog" path="res://Asset/Castle-Dungeon_Tiles/Individual_Tiles/L11.png" id="17_oyb3p"]
+[ext_resource type="Texture2D" uid="uid://db5y30amvutnv" path="res://Asset/Castle-Dungeon_Tiles/Individual_Tiles/P8.png" id="18_jvnna"]
+[ext_resource type="Texture2D" uid="uid://v31ihhsrxv5v" path="res://Asset/Castle-Dungeon_Tiles/Individual_Tiles/S12.png" id="19_b48ew"]
+[ext_resource type="Texture2D" uid="uid://cn3kuhtmsfk18" path="res://Asset/Castle-Dungeon_Tiles/Individual_Tiles/T9.png" id="20_5oxhp"]
+[ext_resource type="Texture2D" uid="uid://dm0yjukpcdljf" path="res://Asset/Castle-Dungeon_Tiles/Individual_Tiles/V8.png" id="21_nt2eh"]
+[ext_resource type="Texture2D" uid="uid://ci7j4xvaunywt" path="res://Asset/Castle-Dungeon_Tiles/Individual_Tiles/W3.png" id="22_5cm5d"]
+[ext_resource type="Texture2D" uid="uid://dkhp6dpqbx8xw" path="res://Asset/Castle-Dungeon_Tiles/Individual_Tiles/W8.png" id="23_5bov3"]
 [ext_resource type="Texture2D" uid="uid://b4oqn4q3e2ixx" path="res://Asset/Castle-Dungeon_Tiles/Individual_Tiles/A7.png" id="25_5w0f0"]
 [ext_resource type="Script" uid="uid://j3q4vwsu4gpb" path="res://Scripts/wall2_character_body_2d.gd" id="26_v1fg3"]
 [ext_resource type="Texture2D" uid="uid://d3bbuv1kot26n" path="res://Asset/Castle-Dungeon_Tiles/Individual_Tiles/D1.png" id="27_wrtin"]
@@ -3012,3 +3024,305 @@ texture = ExtResource("29_vtohw")
 
 [node name="TheMole" parent="." unique_id=1808938513 instance=ExtResource("4_15kh8")]
 position = Vector2(-1, 0)
+
+[node name="C7" type="Sprite2D" parent="." unique_id=1270107865]
+position = Vector2(-32, -1)
+texture = ExtResource("12_drdnd")
+
+[node name="Props" type="Node2D" parent="." unique_id=1226192703]
+
+[node name="I12" type="Sprite2D" parent="Props" unique_id=1184733679]
+position = Vector2(192, 31)
+texture = ExtResource("13_7ewk0")
+
+[node name="I13" type="Sprite2D" parent="Props" unique_id=1999632479]
+position = Vector2(768, 31)
+texture = ExtResource("13_7ewk0")
+
+[node name="I14" type="Sprite2D" parent="Props" unique_id=226110496]
+position = Vector2(1120, 607)
+texture = ExtResource("13_7ewk0")
+
+[node name="I15" type="Sprite2D" parent="Props" unique_id=365105484]
+position = Vector2(2239, 160)
+texture = ExtResource("13_7ewk0")
+
+[node name="I16" type="Sprite2D" parent="Props" unique_id=466217644]
+position = Vector2(704, 31)
+texture = ExtResource("14_lhp3t")
+
+[node name="I17" type="Sprite2D" parent="Props" unique_id=611727510]
+position = Vector2(128, 31)
+texture = ExtResource("14_lhp3t")
+
+[node name="I18" type="Sprite2D" parent="Props" unique_id=1303963542]
+position = Vector2(74, 31)
+texture = ExtResource("14_lhp3t")
+
+[node name="I19" type="Sprite2D" parent="Props" unique_id=755667582]
+position = Vector2(128, 92)
+texture = ExtResource("14_lhp3t")
+
+[node name="T9" type="Sprite2D" parent="Props" unique_id=1657413197]
+position = Vector2(352, 320)
+texture = ExtResource("20_5oxhp")
+
+[node name="T10" type="Sprite2D" parent="Props" unique_id=1334200420]
+position = Vector2(800, 320)
+texture = ExtResource("20_5oxhp")
+
+[node name="T11" type="Sprite2D" parent="Props" unique_id=403665017]
+position = Vector2(1471, 320)
+texture = ExtResource("20_5oxhp")
+
+[node name="T12" type="Sprite2D" parent="Props" unique_id=822754479]
+position = Vector2(2207, 320)
+texture = ExtResource("20_5oxhp")
+
+[node name="V8" type="Sprite2D" parent="Props" unique_id=1837029956]
+position = Vector2(1056, 607)
+texture = ExtResource("21_nt2eh")
+
+[node name="V9" type="Sprite2D" parent="Props" unique_id=1404725663]
+position = Vector2(2239, 224)
+texture = ExtResource("21_nt2eh")
+
+[node name="V10" type="Sprite2D" parent="Props" unique_id=2139554187]
+position = Vector2(192, 96)
+texture = ExtResource("21_nt2eh")
+
+[node name="W3" type="Sprite2D" parent="Props" unique_id=943697494]
+position = Vector2(96, 544)
+texture = ExtResource("22_5cm5d")
+
+[node name="W8" type="Sprite2D" parent="Props" unique_id=1664088960]
+position = Vector2(192, 160)
+texture = ExtResource("23_5bov3")
+
+[node name="Carpet" type="Node2D" parent="." unique_id=313077817]
+position = Vector2(960, 222)
+
+[node name="L11" type="Sprite2D" parent="Carpet" unique_id=1032203950]
+texture = ExtResource("15_gnsmo")
+
+[node name="M10" type="Sprite2D" parent="Carpet" unique_id=242282581]
+position = Vector2(64, 0)
+texture = ExtResource("16_psl12")
+
+[node name="M11" type="Sprite2D" parent="Carpet" unique_id=760565647]
+position = Vector2(128, 0)
+texture = ExtResource("16_psl12")
+
+[node name="M12" type="Sprite2D" parent="Carpet" unique_id=963379967]
+position = Vector2(191, 0)
+texture = ExtResource("16_psl12")
+
+[node name="M13" type="Sprite2D" parent="Carpet" unique_id=1928297414]
+position = Vector2(255, 0)
+texture = ExtResource("16_psl12")
+
+[node name="M14" type="Sprite2D" parent="Carpet" unique_id=879147994]
+position = Vector2(255, 162)
+rotation = 3.1415927
+texture = ExtResource("16_psl12")
+
+[node name="M15" type="Sprite2D" parent="Carpet" unique_id=2084655961]
+position = Vector2(191, 162)
+rotation = 3.1415927
+texture = ExtResource("16_psl12")
+
+[node name="M16" type="Sprite2D" parent="Carpet" unique_id=2074307477]
+position = Vector2(128, 162)
+rotation = 3.1415927
+texture = ExtResource("16_psl12")
+
+[node name="M17" type="Sprite2D" parent="Carpet" unique_id=1370347075]
+position = Vector2(64, 162)
+rotation = 3.1415927
+texture = ExtResource("16_psl12")
+
+[node name="L10" type="Sprite2D" parent="Carpet" unique_id=2024945602]
+position = Vector2(319, 162)
+rotation = -3.1415925
+texture = ExtResource("15_gnsmo")
+
+[node name="L12" type="Sprite2D" parent="Carpet" unique_id=1766825470]
+position = Vector2(0, 162)
+texture = ExtResource("17_oyb3p")
+
+[node name="L13" type="Sprite2D" parent="Carpet" unique_id=46516001]
+position = Vector2(319, 0)
+rotation = -3.1415925
+texture = ExtResource("17_oyb3p")
+
+[node name="P8" type="Sprite2D" parent="Carpet" unique_id=944166436]
+position = Vector2(-18, 98)
+texture = ExtResource("18_jvnna")
+
+[node name="P9" type="Sprite2D" parent="Carpet" unique_id=236296658]
+position = Vector2(-18, 34)
+texture = ExtResource("18_jvnna")
+
+[node name="P10" type="Sprite2D" parent="Carpet" unique_id=1758215654]
+position = Vector2(337, 34)
+rotation = 3.1415927
+texture = ExtResource("18_jvnna")
+
+[node name="P11" type="Sprite2D" parent="Carpet" unique_id=1547437018]
+position = Vector2(337, 98)
+rotation = 3.1415927
+texture = ExtResource("18_jvnna")
+
+[node name="S12" type="Sprite2D" parent="Carpet" unique_id=634584051]
+position = Vector2(46, 98)
+texture = ExtResource("19_b48ew")
+
+[node name="S13" type="Sprite2D" parent="Carpet" unique_id=483030435]
+position = Vector2(110, 98)
+texture = ExtResource("19_b48ew")
+
+[node name="S14" type="Sprite2D" parent="Carpet" unique_id=1036755848]
+position = Vector2(173, 98)
+texture = ExtResource("19_b48ew")
+
+[node name="S15" type="Sprite2D" parent="Carpet" unique_id=2047289332]
+position = Vector2(237, 98)
+texture = ExtResource("19_b48ew")
+
+[node name="S16" type="Sprite2D" parent="Carpet" unique_id=1639985095]
+position = Vector2(287, 98)
+texture = ExtResource("19_b48ew")
+
+[node name="S17" type="Sprite2D" parent="Carpet" unique_id=183784355]
+position = Vector2(287, 52)
+texture = ExtResource("19_b48ew")
+
+[node name="S18" type="Sprite2D" parent="Carpet" unique_id=22224769]
+position = Vector2(223, 52)
+texture = ExtResource("19_b48ew")
+
+[node name="S19" type="Sprite2D" parent="Carpet" unique_id=35353117]
+position = Vector2(160, 52)
+texture = ExtResource("19_b48ew")
+
+[node name="S20" type="Sprite2D" parent="Carpet" unique_id=882395339]
+position = Vector2(96, 52)
+texture = ExtResource("19_b48ew")
+
+[node name="S21" type="Sprite2D" parent="Carpet" unique_id=1246615278]
+position = Vector2(37, 49)
+texture = ExtResource("19_b48ew")
+
+[node name="Carpet2" type="Node2D" parent="." unique_id=1189858872]
+position = Vector2(1696, 222)
+
+[node name="L11" type="Sprite2D" parent="Carpet2" unique_id=488622828]
+texture = ExtResource("15_gnsmo")
+
+[node name="M10" type="Sprite2D" parent="Carpet2" unique_id=1254078869]
+position = Vector2(64, 0)
+texture = ExtResource("16_psl12")
+
+[node name="M11" type="Sprite2D" parent="Carpet2" unique_id=658971018]
+position = Vector2(128, 0)
+texture = ExtResource("16_psl12")
+
+[node name="M12" type="Sprite2D" parent="Carpet2" unique_id=1317175985]
+position = Vector2(191, 0)
+texture = ExtResource("16_psl12")
+
+[node name="M13" type="Sprite2D" parent="Carpet2" unique_id=49337797]
+position = Vector2(255, 0)
+texture = ExtResource("16_psl12")
+
+[node name="M14" type="Sprite2D" parent="Carpet2" unique_id=1099314741]
+position = Vector2(255, 162)
+rotation = 3.1415927
+texture = ExtResource("16_psl12")
+
+[node name="M15" type="Sprite2D" parent="Carpet2" unique_id=2104335799]
+position = Vector2(191, 162)
+rotation = 3.1415927
+texture = ExtResource("16_psl12")
+
+[node name="M16" type="Sprite2D" parent="Carpet2" unique_id=771903605]
+position = Vector2(128, 162)
+rotation = 3.1415927
+texture = ExtResource("16_psl12")
+
+[node name="M17" type="Sprite2D" parent="Carpet2" unique_id=264290999]
+position = Vector2(64, 162)
+rotation = 3.1415927
+texture = ExtResource("16_psl12")
+
+[node name="L10" type="Sprite2D" parent="Carpet2" unique_id=2007170009]
+position = Vector2(319, 162)
+rotation = -3.1415925
+texture = ExtResource("15_gnsmo")
+
+[node name="L12" type="Sprite2D" parent="Carpet2" unique_id=1478041655]
+position = Vector2(0, 162)
+texture = ExtResource("17_oyb3p")
+
+[node name="L13" type="Sprite2D" parent="Carpet2" unique_id=1219410924]
+position = Vector2(319, 0)
+rotation = -3.1415925
+texture = ExtResource("17_oyb3p")
+
+[node name="P8" type="Sprite2D" parent="Carpet2" unique_id=757672028]
+position = Vector2(-18, 98)
+texture = ExtResource("18_jvnna")
+
+[node name="P9" type="Sprite2D" parent="Carpet2" unique_id=791554042]
+position = Vector2(-18, 34)
+texture = ExtResource("18_jvnna")
+
+[node name="P10" type="Sprite2D" parent="Carpet2" unique_id=799724224]
+position = Vector2(337, 34)
+rotation = 3.1415927
+texture = ExtResource("18_jvnna")
+
+[node name="P11" type="Sprite2D" parent="Carpet2" unique_id=1086052560]
+position = Vector2(337, 98)
+rotation = 3.1415927
+texture = ExtResource("18_jvnna")
+
+[node name="S12" type="Sprite2D" parent="Carpet2" unique_id=81720514]
+position = Vector2(46, 98)
+texture = ExtResource("19_b48ew")
+
+[node name="S13" type="Sprite2D" parent="Carpet2" unique_id=1957192468]
+position = Vector2(110, 98)
+texture = ExtResource("19_b48ew")
+
+[node name="S14" type="Sprite2D" parent="Carpet2" unique_id=2112604311]
+position = Vector2(173, 98)
+texture = ExtResource("19_b48ew")
+
+[node name="S15" type="Sprite2D" parent="Carpet2" unique_id=2010421644]
+position = Vector2(237, 98)
+texture = ExtResource("19_b48ew")
+
+[node name="S16" type="Sprite2D" parent="Carpet2" unique_id=1789785997]
+position = Vector2(287, 98)
+texture = ExtResource("19_b48ew")
+
+[node name="S17" type="Sprite2D" parent="Carpet2" unique_id=424023691]
+position = Vector2(287, 52)
+texture = ExtResource("19_b48ew")
+
+[node name="S18" type="Sprite2D" parent="Carpet2" unique_id=483610914]
+position = Vector2(223, 52)
+texture = ExtResource("19_b48ew")
+
+[node name="S19" type="Sprite2D" parent="Carpet2" unique_id=1365793916]
+position = Vector2(160, 52)
+texture = ExtResource("19_b48ew")
+
+[node name="S20" type="Sprite2D" parent="Carpet2" unique_id=1119151118]
+position = Vector2(96, 52)
+texture = ExtResource("19_b48ew")
+
+[node name="S21" type="Sprite2D" parent="Carpet2" unique_id=1244831940]
+position = Vector2(37, 49)
+texture = ExtResource("19_b48ew")
