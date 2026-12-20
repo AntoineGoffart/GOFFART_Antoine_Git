@@ -3,6 +3,7 @@ class_name themole
 
 var Marteau : weapon = weapon.new(weapon.weapontype.HAMMER)
 var TheMole : character = character.new("TheMole", 50, 100, Marteau)
+@onready var life_full_label: Label = $CanvasLayer/HUD/Label
 
 # Variable pour activer/désactiver le monitoring de la zone de dégat du marteau de TheMole
 @onready var damage_area: Area2D = $characterbody_2D/Damage_area
@@ -29,6 +30,7 @@ func heal(amount : int)-> void:
 		print("Je me soigne")
 		if TheMole.current_health >= TheMole.max_health:
 			TheMole.current_health = TheMole.max_health
+			life_full_label.visible = true
 			print("Vie max")
 		
 func print_health() -> void:

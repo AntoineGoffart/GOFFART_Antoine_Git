@@ -31,11 +31,13 @@ func on_being_catched(instanceID: int):
 	# Identifie l'id en contact pour l'associer au signal on_collision_entered
 	if (get_instance_id() != instanceID):
 		return
-		
-	set_physics_process(false)
-	visible = false
+	
+	Brutus.current_health -= 50
+	if (Brutus.current_health <= 0):
+		set_physics_process(false)
+		visible = false
 
 	
-	queue_free()
-	get_tree().change_scene_to_packed(scene_level_finished)
-	print("Niveau terminé")
+		queue_free()
+		get_tree().change_scene_to_packed(scene_level_finished)
+		print("Niveau terminé")
