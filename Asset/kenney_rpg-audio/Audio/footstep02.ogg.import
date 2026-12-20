@@ -13,7 +13,7 @@ dest_files=["res://.godot/imported/footstep02.ogg-3f3af9999089f22ccace34ab95a857
 [params]
 
 loop=false
-loop_offset=0
-bpm=0
+loop_offset=0.0
+bpm=60.0
 beat_count=0
 bar_beats=4

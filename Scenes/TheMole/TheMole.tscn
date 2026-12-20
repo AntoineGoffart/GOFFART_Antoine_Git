@@ -24,7 +24,6 @@
 [ext_resource type="Texture2D" uid="uid://cyu2677nptgxv" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/11.png" id="20_glbrk"]
 [ext_resource type="Texture2D" uid="uid://cpw1xwluaieux" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/12.png" id="21_c0rrp"]
 [ext_resource type="Script" uid="uid://co3ofwev6exna" path="res://Scenes/TheMole/TheMoleHUD.gd" id="24_v3nmy"]
-[ext_resource type="AudioStream" uid="uid://du0e1k2gexlmv" path="res://Asset/kenney_rpg-audio/Audio/footstep02.ogg" id="25_xs6bq"]
 [ext_resource type="AudioStream" uid="uid://b5mf0ewfddxvb" path="res://Asset/kenney_rpg-audio/Audio/drawKnife2.ogg" id="26_yfvpv"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_vyxod"]
@@ -148,10 +147,6 @@ offset_bottom = 616.0
 text = "KillCount"
 
 [node name="AudioListener2D" type="AudioListener2D" parent="." unique_id=1785092660]
-
-[node name="Footstep02" type="AudioStreamPlayer" parent="AudioListener2D" unique_id=1139717044]
-stream = ExtResource("25_xs6bq")
-mix_target = 2
 
 [node name="DrawKnife2" type="AudioStreamPlayer" parent="AudioListener2D" unique_id=1660219789]
 stream = ExtResource("26_yfvpv")

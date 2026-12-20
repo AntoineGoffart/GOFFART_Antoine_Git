@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://do5dlwftm16oy" path="res://Scenes/Meatboy/Meatboy.tscn" id="2_15kh8"]
 [ext_resource type="PackedScene" uid="uid://cen8j04v08wwu" path="res://Scenes/Brutus/Brutus.tscn" id="3_viu5a"]
 [ext_resource type="PackedScene" uid="uid://iqmdrfl7833e" path="res://Scenes/TheMole/TheMole.tscn" id="4_15kh8"]
+[ext_resource type="AudioStream" uid="uid://mugfkc2s51hr" path="res://Asset/kenney_rpg-audio/Audio/doorClose_2.ogg" id="8_nt2eh"]
 [ext_resource type="Texture2D" uid="uid://prnnj0lo1ega" path="res://Asset/Castle-Dungeon_Tiles/Individual_Tiles/B5.png" id="10_mai8y"]
 [ext_resource type="Texture2D" uid="uid://cv6kg2y1185xb" path="res://Asset/Castle-Dungeon_Tiles/Individual_Tiles/B9.png" id="11_76v2p"]
 [ext_resource type="Texture2D" uid="uid://c83gn2uisipwe" path="res://Asset/Castle-Dungeon_Tiles/Individual_Tiles/C7.png" id="12_drdnd"]
@@ -1553,6 +1554,12 @@ scale = Vector2(4.615, 1)
 position = Vector2(246, 634)
 rotation = 1.5707964
 scale = Vector2(4.615, 1)
+
+[node name="AudioListener2D" type="AudioListener2D" parent="wall_door" unique_id=510113006]
+
+[node name="DoorClose2" type="AudioStreamPlayer" parent="wall_door/AudioListener2D" unique_id=1786443865]
+stream = ExtResource("8_nt2eh")
+volume_db = -16.93
 
 [node name="BlackScreen" type="ColorRect" parent="." unique_id=56129947]
 show_behind_parent = true
