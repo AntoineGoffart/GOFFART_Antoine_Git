@@ -146,6 +146,24 @@ offset_right = 117.0
 offset_bottom = 616.0
 text = "KillCount"
 
+[node name="heal_Button" type="Button" parent="CanvasLayer/HUD" unique_id=1555602009]
+layout_mode = 1
+offset_left = 44.0
+offset_top = 97.0
+offset_right = 103.0
+offset_bottom = 128.0
+text = "Heal"
+
+[node name="Label" type="Label" parent="CanvasLayer/HUD" unique_id=1958208798]
+visible = false
+modulate = Color(1, 0, 0, 1)
+layout_mode = 0
+offset_left = 164.0
+offset_top = 35.0
+offset_right = 224.0
+offset_bottom = 58.0
+text = "Life Full"
+
 [node name="AudioListener2D" type="AudioListener2D" parent="." unique_id=1785092660]
 
 [node name="DrawKnife2" type="AudioStreamPlayer" parent="AudioListener2D" unique_id=1660219789]
