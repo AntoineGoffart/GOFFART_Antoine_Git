@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://de4yfd2ol7mb7"]
 
 [ext_resource type="Texture2D" uid="uid://bg5poh6co13cd" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Decor/Backs_tiles_decals/Dungeon/ruins/big_ruins1.png" id="1_2b7xb"]
-[ext_resource type="Script" uid="uid://pg8itev57wwt" path="res://Scenes/level_finished_label.gd" id="2_ljaop"]
+[ext_resource type="Script" uid="uid://pg8itev57wwt" path="res://Scripts/level_finished_label.gd" id="2_ljaop"]
 [ext_resource type="Texture2D" uid="uid://c4w1nnd036gxl" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/1.png" id="3_qpuq6"]
 [ext_resource type="Texture2D" uid="uid://c8b7icx2xjuoy" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/2.png" id="4_c8rf4"]
 [ext_resource type="Texture2D" uid="uid://c3jaynpl6ww4x" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/3.png" id="5_tv5lv"]

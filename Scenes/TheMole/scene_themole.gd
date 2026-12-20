@@ -19,7 +19,7 @@ func _process(delta: float) -> void:
 	TheMole.name.emit(TheMole.char_name)
 
 	#Apelle la fonction heal du character TheMole avec le clic droit de la souris
-	heal(30)
+	heal(10)
 	# Apelle la fonction amount_attack du character TheMole et imprime le nombre de point de dégat par attaque
 	amount_attack(50)
 
