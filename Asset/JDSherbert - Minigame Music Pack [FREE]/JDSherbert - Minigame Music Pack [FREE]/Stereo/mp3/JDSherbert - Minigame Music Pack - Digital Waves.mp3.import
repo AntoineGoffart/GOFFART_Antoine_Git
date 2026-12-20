@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://e7wpba6dc6iy"
+path="res://.godot/imported/JDSherbert - Minigame Music Pack - Digital Waves.mp3-b47cd5d65d7f8b7dafacb38075f26926.mp3str"
+
+[deps]
+
+source_file="res://Asset/JDSherbert - Minigame Music Pack [FREE]/JDSherbert - Minigame Music Pack [FREE]/Stereo/mp3/JDSherbert - Minigame Music Pack - Digital Waves.mp3"
+dest_files=["res://.godot/imported/JDSherbert - Minigame Music Pack - Digital Waves.mp3-b47cd5d65d7f8b7dafacb38075f26926.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

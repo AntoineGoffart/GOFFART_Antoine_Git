@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://ccgw1fljv4dta"
+path="res://.godot/imported/JDSherbert - Minigame Music Pack - Temple Puzzle.ogg-e94d361b3eb9744aa5220feef3d79df7.oggvorbisstr"
+
+[deps]
+
+source_file="res://Asset/JDSherbert - Minigame Music Pack [FREE]/JDSherbert - Minigame Music Pack [FREE]/Stereo/ogg/JDSherbert - Minigame Music Pack - Temple Puzzle.ogg"
+dest_files=["res://.godot/imported/JDSherbert - Minigame Music Pack - Temple Puzzle.ogg-e94d361b3eb9744aa5220feef3d79df7.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

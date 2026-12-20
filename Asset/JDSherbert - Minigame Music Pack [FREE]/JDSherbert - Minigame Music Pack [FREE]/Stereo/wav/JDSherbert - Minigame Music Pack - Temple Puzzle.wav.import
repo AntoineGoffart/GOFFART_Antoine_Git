@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://eb6w3xdjt3wx"
+path="res://.godot/imported/JDSherbert - Minigame Music Pack - Temple Puzzle.wav-477bb48c86414fd647edb400eb9aa006.sample"
+
+[deps]
+
+source_file="res://Asset/JDSherbert - Minigame Music Pack [FREE]/JDSherbert - Minigame Music Pack [FREE]/Stereo/wav/JDSherbert - Minigame Music Pack - Temple Puzzle.wav"
+dest_files=["res://.godot/imported/JDSherbert - Minigame Music Pack - Temple Puzzle.wav-477bb48c86414fd647edb400eb9aa006.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

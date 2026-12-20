@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://2v0h7i0h2ml2"
+path="res://.godot/imported/JDSherbert - Minigame Music Pack - Beach Vibes.ogg-c5e4c15bde4660f705f610ea30d31224.oggvorbisstr"
+
+[deps]
+
+source_file="res://Asset/JDSherbert - Minigame Music Pack [FREE]/JDSherbert - Minigame Music Pack [FREE]/Stereo/ogg/JDSherbert - Minigame Music Pack - Beach Vibes.ogg"
+dest_files=["res://.godot/imported/JDSherbert - Minigame Music Pack - Beach Vibes.ogg-c5e4c15bde4660f705f610ea30d31224.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

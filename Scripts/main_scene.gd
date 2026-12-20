@@ -10,12 +10,14 @@ var Enemy_array : Array[PackedScene]
 # Signal pour indiquer le nombre de Meatboy présent dans la scène dans le HUD
 signal number_of_meatboy(number : int)
 
+@onready var music: AudioStreamPlayer = $AudioListener2D/JdSherbertMinigameMusicPackCorruptedCircuitry
 
 var TheMole : themole
 
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	music.play()
 	#Spawn les 5 Meatboy et 1 Brutus
 	for i in range(5):
 		spawn_Meatboy()  #Fait apparaitre 5 Meatboy

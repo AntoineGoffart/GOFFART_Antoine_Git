@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://7fm4ou43tpjv"
+path="res://.godot/imported/JDSherbert - Minigame Music Pack - Blackjack.mp3-4c945f579cd25d1e0edf8422a5365fce.mp3str"
+
+[deps]
+
+source_file="res://Asset/JDSherbert - Minigame Music Pack [FREE]/JDSherbert - Minigame Music Pack [FREE]/Stereo/mp3/JDSherbert - Minigame Music Pack - Blackjack.mp3"
+dest_files=["res://.godot/imported/JDSherbert - Minigame Music Pack - Blackjack.mp3-4c945f579cd25d1e0edf8422a5365fce.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

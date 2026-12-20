@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://2lfvws31m78j"
+path="res://.godot/imported/JDSherbert - Minigame Music Pack - Blackjack.ogg-f6766cae27c71a69d884c11b68002dfe.oggvorbisstr"
+
+[deps]
+
+source_file="res://Asset/JDSherbert - Minigame Music Pack [FREE]/JDSherbert - Minigame Music Pack [FREE]/Stereo/ogg/JDSherbert - Minigame Music Pack - Blackjack.ogg"
+dest_files=["res://.godot/imported/JDSherbert - Minigame Music Pack - Blackjack.ogg-f6766cae27c71a69d884c11b68002dfe.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

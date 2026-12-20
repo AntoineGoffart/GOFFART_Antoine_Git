@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://did8nbjw4bwbh"
+path="res://.godot/imported/JDSherbert - Minigame Music Pack - Refreshing Dawn.mp3-4aaccd80356b99c8c0c1b242276a2cf8.mp3str"
+
+[deps]
+
+source_file="res://Asset/JDSherbert - Minigame Music Pack [FREE]/JDSherbert - Minigame Music Pack [FREE]/Stereo/mp3/JDSherbert - Minigame Music Pack - Refreshing Dawn.mp3"
+dest_files=["res://.godot/imported/JDSherbert - Minigame Music Pack - Refreshing Dawn.mp3-4aaccd80356b99c8c0c1b242276a2cf8.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

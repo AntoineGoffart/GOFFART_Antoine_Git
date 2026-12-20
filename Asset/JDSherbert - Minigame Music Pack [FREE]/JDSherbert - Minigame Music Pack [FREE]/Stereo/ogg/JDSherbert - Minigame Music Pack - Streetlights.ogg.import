@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dk5nu2cfrm61w"
+path="res://.godot/imported/JDSherbert - Minigame Music Pack - Streetlights.ogg-463fbb964e785acf99b7135a2b1e655e.oggvorbisstr"
+
+[deps]
+
+source_file="res://Asset/JDSherbert - Minigame Music Pack [FREE]/JDSherbert - Minigame Music Pack [FREE]/Stereo/ogg/JDSherbert - Minigame Music Pack - Streetlights.ogg"
+dest_files=["res://.godot/imported/JDSherbert - Minigame Music Pack - Streetlights.ogg-463fbb964e785acf99b7135a2b1e655e.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -38,9 +38,9 @@ func print_health() -> void:
 
 
 	#Imprime le nombre de point de dégat par attaque
-func amount_attack(amount_damage : int) -> void:
+func amount_attack(amount_attack : int) -> void:
 	if (Input.is_action_just_pressed("Attack")):
-		print(TheMole.char_name, " a fait ", amount_damage, " point de dégat")
+		print(TheMole.char_name, " a fait ", amount_attack, " point de dégat")
 		# Si true, la zone de dégat s'active, le signal on_collision_entered peut détruire les cibles
 		damage_area.monitoring = true
 		print(damage_area.monitoring)

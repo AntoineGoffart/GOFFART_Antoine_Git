@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://chqbb3gljj8r8"
+path="res://.godot/imported/JDSherbert - Minigame Music Pack - Beach Vibes.wav-d072a0e6cf74c8fe071bc1d324cc039a.sample"
+
+[deps]
+
+source_file="res://Asset/JDSherbert - Minigame Music Pack [FREE]/JDSherbert - Minigame Music Pack [FREE]/Stereo/wav/JDSherbert - Minigame Music Pack - Beach Vibes.wav"
+dest_files=["res://.godot/imported/JDSherbert - Minigame Music Pack - Beach Vibes.wav-d072a0e6cf74c8fe071bc1d324cc039a.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

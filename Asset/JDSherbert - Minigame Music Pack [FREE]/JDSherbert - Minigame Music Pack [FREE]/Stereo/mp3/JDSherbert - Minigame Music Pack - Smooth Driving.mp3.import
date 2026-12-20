@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://gdgpfp4sdimj"
+path="res://.godot/imported/JDSherbert - Minigame Music Pack - Smooth Driving.mp3-d417eeeca9ad3f3f7e8e3de1df68eee3.mp3str"
+
+[deps]
+
+source_file="res://Asset/JDSherbert - Minigame Music Pack [FREE]/JDSherbert - Minigame Music Pack [FREE]/Stereo/mp3/JDSherbert - Minigame Music Pack - Smooth Driving.mp3"
+dest_files=["res://.godot/imported/JDSherbert - Minigame Music Pack - Smooth Driving.mp3-d417eeeca9ad3f3f7e8e3de1df68eee3.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

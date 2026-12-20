@@ -19,6 +19,7 @@
 [ext_resource type="Texture2D" uid="uid://dm0yjukpcdljf" path="res://Asset/Castle-Dungeon_Tiles/Individual_Tiles/V8.png" id="21_nt2eh"]
 [ext_resource type="Texture2D" uid="uid://ci7j4xvaunywt" path="res://Asset/Castle-Dungeon_Tiles/Individual_Tiles/W3.png" id="22_5cm5d"]
 [ext_resource type="Texture2D" uid="uid://dkhp6dpqbx8xw" path="res://Asset/Castle-Dungeon_Tiles/Individual_Tiles/W8.png" id="23_5bov3"]
+[ext_resource type="AudioStream" uid="uid://c8oppwoq6yja2" path="res://Asset/JDSherbert - Minigame Music Pack [FREE]/JDSherbert - Minigame Music Pack [FREE]/Stereo/mp3/JDSherbert - Minigame Music Pack - Corrupted Circuitry.mp3" id="25_5cm5d"]
 [ext_resource type="Texture2D" uid="uid://b4oqn4q3e2ixx" path="res://Asset/Castle-Dungeon_Tiles/Individual_Tiles/A7.png" id="25_5w0f0"]
 [ext_resource type="Script" uid="uid://j3q4vwsu4gpb" path="res://Scripts/wall2_character_body_2d.gd" id="26_v1fg3"]
 [ext_resource type="Texture2D" uid="uid://d3bbuv1kot26n" path="res://Asset/Castle-Dungeon_Tiles/Individual_Tiles/D1.png" id="27_wrtin"]
@@ -3333,3 +3334,9 @@ texture = ExtResource("19_b48ew")
 [node name="S21" type="Sprite2D" parent="Carpet2" unique_id=1244831940]
 position = Vector2(37, 49)
 texture = ExtResource("19_b48ew")
+
+[node name="AudioListener2D" type="AudioListener2D" parent="." unique_id=2107479641]
+
+[node name="JdSherbertMinigameMusicPackCorruptedCircuitry" type="AudioStreamPlayer" parent="AudioListener2D" unique_id=1363857625]
+stream = ExtResource("25_5cm5d")
+volume_db = -10.0

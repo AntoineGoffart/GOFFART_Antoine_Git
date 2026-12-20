@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bj3hnyc6lwys4"
+path="res://.godot/imported/JDSherbert - Minigame Music Pack - A Minor Distraction.wav-41af7b769d375268fa1fd00cf68834b6.sample"
+
+[deps]
+
+source_file="res://Asset/JDSherbert - Minigame Music Pack [FREE]/JDSherbert - Minigame Music Pack [FREE]/Stereo/wav/JDSherbert - Minigame Music Pack - A Minor Distraction.wav"
+dest_files=["res://.godot/imported/JDSherbert - Minigame Music Pack - A Minor Distraction.wav-41af7b769d375268fa1fd00cf68834b6.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -23,6 +23,7 @@
 [ext_resource type="Texture2D" uid="uid://b6gfv14clcgvk" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/19.png" id="21_ha7no"]
 [ext_resource type="Texture2D" uid="uid://d1o3p7vjilkic" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/20.png" id="22_hv7t3"]
 [ext_resource type="Texture2D" uid="uid://cnncknfoklqsj" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/21.png" id="23_c0e7m"]
+[ext_resource type="AudioStream" uid="uid://e7wpba6dc6iy" path="res://Asset/JDSherbert - Minigame Music Pack [FREE]/JDSherbert - Minigame Music Pack [FREE]/Stereo/mp3/JDSherbert - Minigame Music Pack - Digital Waves.mp3" id="24_qpuq6"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_5v3e5"]
 animations = [{
@@ -576,11 +577,19 @@ anchor_left = 0.5
 anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = -108.5
-offset_top = -87.0
-offset_right = 178.5
-offset_bottom = -38.0
+offset_left = -152.5
+offset_top = -88.0
+offset_right = 222.5
+offset_bottom = 13.0
 grow_horizontal = 2
 grow_vertical = 0
 text = "Gary Shaw (Assets \"Castle-Dungeon\")
-NovelY (Assets \"Sir Ultraviolence\")"
+NovelY (Assets \"Sir Ultraviolence\")
+Sound effects : Kenney or www.kenney.nl
+Musics by JDSherbert – https://jdsherbert.itch.io"
+
+[node name="AudioListener2D" type="AudioListener2D" parent="." unique_id=1979163032]
+
+[node name="JdSherbertMinigameMusicPackDigitalWaves" type="AudioStreamPlayer" parent="AudioListener2D" unique_id=358384231]
+stream = ExtResource("24_qpuq6")
+volume_db = -10.0
