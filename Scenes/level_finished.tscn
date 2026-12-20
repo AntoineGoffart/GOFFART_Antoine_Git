@@ -1,12 +1,107 @@
 [gd_scene format=3 uid="uid://de4yfd2ol7mb7"]
 
 [ext_resource type="Texture2D" uid="uid://bg5poh6co13cd" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Decor/Backs_tiles_decals/Dungeon/ruins/big_ruins1.png" id="1_2b7xb"]
+[ext_resource type="Script" uid="uid://pg8itev57wwt" path="res://Scenes/level_finished_label.gd" id="2_ljaop"]
+[ext_resource type="Texture2D" uid="uid://c4w1nnd036gxl" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/1.png" id="3_qpuq6"]
+[ext_resource type="Texture2D" uid="uid://c8b7icx2xjuoy" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/2.png" id="4_c8rf4"]
+[ext_resource type="Texture2D" uid="uid://c3jaynpl6ww4x" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/3.png" id="5_tv5lv"]
+[ext_resource type="Texture2D" uid="uid://bpy8f2y1tj3ku" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/4.png" id="6_bpnd4"]
+[ext_resource type="Texture2D" uid="uid://b4x7qmuxpctmt" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/5.png" id="7_6wrie"]
+[ext_resource type="Texture2D" uid="uid://ft81xejgmdpw" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/6.png" id="8_5qlky"]
+[ext_resource type="Texture2D" uid="uid://wrhicgio6ss3" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/7.png" id="9_3gb0c"]
+[ext_resource type="Texture2D" uid="uid://cuq4rslafa7n6" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/8.png" id="10_aonk2"]
+[ext_resource type="Texture2D" uid="uid://dccxdp3pljm5i" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/9.png" id="11_ehwar"]
+[ext_resource type="Texture2D" uid="uid://bwf0vhi1x7nyc" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/10.png" id="12_tef3p"]
+[ext_resource type="Texture2D" uid="uid://b5sfnq5qdgmj" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/11.png" id="13_fewin"]
+[ext_resource type="Texture2D" uid="uid://cmvi51fvewovg" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/12.png" id="14_b20e3"]
+[ext_resource type="Texture2D" uid="uid://brexrywmlalg6" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/13.png" id="15_h4onw"]
+[ext_resource type="Texture2D" uid="uid://c2f16l8eu72pf" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/14.png" id="16_khcmg"]
+[ext_resource type="Texture2D" uid="uid://ddtaxh1x2bsj1" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/15.png" id="17_1slxk"]
+[ext_resource type="Texture2D" uid="uid://dx6adsuwygug6" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/16.png" id="18_p4e8i"]
+[ext_resource type="Texture2D" uid="uid://du0ys8c62tank" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/17.png" id="19_h8gdq"]
+[ext_resource type="Texture2D" uid="uid://ccmei1ah3ypdg" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/18.png" id="20_a7qv7"]
+[ext_resource type="Texture2D" uid="uid://b6gfv14clcgvk" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/19.png" id="21_ha7no"]
+[ext_resource type="Texture2D" uid="uid://d1o3p7vjilkic" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/20.png" id="22_hv7t3"]
+[ext_resource type="Texture2D" uid="uid://cnncknfoklqsj" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/21.png" id="23_c0e7m"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5v3e5"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_qpuq6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_c8rf4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_tv5lv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_bpnd4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_6wrie")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_5qlky")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_3gb0c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_aonk2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_ehwar")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_tef3p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_fewin")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_b20e3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_h4onw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_khcmg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_1slxk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_p4e8i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_h8gdq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_a7qv7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_ha7no")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_hv7t3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_c0e7m")
+}],
+"loop": 0,
+"name": &"Level_finished",
+"speed": 5.0
+}]
 
 [node name="Level_finished" type="Control" unique_id=1561662237]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_right = -111.0
+offset_bottom = -140.0
 grow_horizontal = 2
 grow_vertical = 2
 
@@ -433,21 +528,31 @@ show_behind_parent = true
 position = Vector2(1172, 670)
 texture = ExtResource("1_2b7xb")
 
-[node name="Label" type="Label" parent="." unique_id=488652663]
+[node name="Level_finished_label" type="Label" parent="." unique_id=488652663]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -386.5
-offset_top = -34.5
-offset_right = 386.5
-offset_bottom = 34.5
+offset_left = -94.00003
+offset_top = -24.0
+offset_right = 679.0
+offset_bottom = 45.0
 grow_horizontal = 2
 grow_vertical = 2
+scale = Vector2(0.36246234, 0.7752485)
 theme_override_font_sizes/font_size = 50
 text = "Congratulations, level finished ! "
+script = ExtResource("2_ljaop")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1844929074]
+show_behind_parent = true
+position = Vector2(563.19995, 261.5)
+scale = Vector2(1.5199999, 0.99999994)
+sprite_frames = SubResource("SpriteFrames_5v3e5")
+animation = &"Level_finished"
+speed_scale = 5.0
 
 [node name="Label3" type="Label" parent="." unique_id=1308371204]
 layout_mode = 1
@@ -456,10 +561,10 @@ anchor_left = 0.5
 anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = -66.0
-offset_top = -120.0
-offset_right = 67.0
-offset_bottom = -97.0
+offset_left = -31.5
+offset_top = -122.0
+offset_right = 101.5
+offset_bottom = -99.0
 grow_horizontal = 2
 grow_vertical = 0
 text = "Many thanks to : "
@@ -471,10 +576,10 @@ anchor_left = 0.5
 anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = -143.0
-offset_top = -88.0
-offset_right = 144.0
-offset_bottom = -39.0
+offset_left = -108.5
+offset_top = -87.0
+offset_right = 178.5
+offset_bottom = -38.0
 grow_horizontal = 2
 grow_vertical = 0
 text = "Gary Shaw (Assets \"Castle-Dungeon\")
