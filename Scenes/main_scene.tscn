@@ -43,6 +43,9 @@ script = ExtResource("1_yb0ja")
 Meatboy_scene = ExtResource("2_15kh8")
 Brutus_scene = ExtResource("3_viu5a")
 
+[node name="TheMole" parent="." unique_id=1808938513 instance=ExtResource("4_15kh8")]
+position = Vector2(-1, 0)
+
 [node name="Path2D" type="Path2D" parent="." unique_id=730090632]
 position = Vector2(545.7261, 204.11832)
 scale = Vector2(0.714476, 0.88169014)
@@ -1571,15 +1574,6 @@ offset_bottom = -1509.0
 scale = Vector2(194.22261, 103.5461)
 color = Color(0, 0, 0, 1)
 
-[node name="B5" type="Sprite2D" parent="." unique_id=1985695198]
-position = Vector2(-72, -2)
-rotation = -1.5707964
-texture = ExtResource("10_mai8y")
-
-[node name="B9" type="Sprite2D" parent="." unique_id=638846282]
-position = Vector2(-13, -42)
-texture = ExtResource("11_76v2p")
-
 [node name="Ground_tiles" type="Node2D" parent="." unique_id=1450043781]
 
 [node name="ground_tiles" type="Node2D" parent="Ground_tiles" unique_id=198374223]
@@ -3030,12 +3024,18 @@ texture = ExtResource("29_vtohw")
 position = Vector2(1104, 465)
 texture = ExtResource("29_vtohw")
 
-[node name="TheMole" parent="." unique_id=1808938513 instance=ExtResource("4_15kh8")]
-position = Vector2(-1, 0)
-
-[node name="C7" type="Sprite2D" parent="." unique_id=1270107865]
+[node name="C7" type="Sprite2D" parent="Ground_tiles" unique_id=1270107865]
 position = Vector2(-32, -1)
 texture = ExtResource("12_drdnd")
+
+[node name="B5" type="Sprite2D" parent="Ground_tiles" unique_id=1985695198]
+position = Vector2(-72, -2)
+rotation = -1.5707964
+texture = ExtResource("10_mai8y")
+
+[node name="B9" type="Sprite2D" parent="Ground_tiles" unique_id=638846282]
+position = Vector2(-13, -42)
+texture = ExtResource("11_76v2p")
 
 [node name="Props" type="Node2D" parent="." unique_id=1226192703]
 
@@ -3107,231 +3107,231 @@ texture = ExtResource("22_5cm5d")
 position = Vector2(192, 160)
 texture = ExtResource("23_5bov3")
 
-[node name="Carpet" type="Node2D" parent="." unique_id=313077817]
+[node name="Carpet" type="Node2D" parent="Props" unique_id=313077817]
 position = Vector2(960, 222)
 
-[node name="L11" type="Sprite2D" parent="Carpet" unique_id=1032203950]
+[node name="L11" type="Sprite2D" parent="Props/Carpet" unique_id=1032203950]
 texture = ExtResource("15_gnsmo")
 
-[node name="M10" type="Sprite2D" parent="Carpet" unique_id=242282581]
+[node name="M10" type="Sprite2D" parent="Props/Carpet" unique_id=242282581]
 position = Vector2(64, 0)
 texture = ExtResource("16_psl12")
 
-[node name="M11" type="Sprite2D" parent="Carpet" unique_id=760565647]
+[node name="M11" type="Sprite2D" parent="Props/Carpet" unique_id=760565647]
 position = Vector2(128, 0)
 texture = ExtResource("16_psl12")
 
-[node name="M12" type="Sprite2D" parent="Carpet" unique_id=963379967]
+[node name="M12" type="Sprite2D" parent="Props/Carpet" unique_id=963379967]
 position = Vector2(191, 0)
 texture = ExtResource("16_psl12")
 
-[node name="M13" type="Sprite2D" parent="Carpet" unique_id=1928297414]
+[node name="M13" type="Sprite2D" parent="Props/Carpet" unique_id=1928297414]
 position = Vector2(255, 0)
 texture = ExtResource("16_psl12")
 
-[node name="M14" type="Sprite2D" parent="Carpet" unique_id=879147994]
+[node name="M14" type="Sprite2D" parent="Props/Carpet" unique_id=879147994]
 position = Vector2(255, 162)
 rotation = 3.1415927
 texture = ExtResource("16_psl12")
 
-[node name="M15" type="Sprite2D" parent="Carpet" unique_id=2084655961]
+[node name="M15" type="Sprite2D" parent="Props/Carpet" unique_id=2084655961]
 position = Vector2(191, 162)
 rotation = 3.1415927
 texture = ExtResource("16_psl12")
 
-[node name="M16" type="Sprite2D" parent="Carpet" unique_id=2074307477]
+[node name="M16" type="Sprite2D" parent="Props/Carpet" unique_id=2074307477]
 position = Vector2(128, 162)
 rotation = 3.1415927
 texture = ExtResource("16_psl12")
 
-[node name="M17" type="Sprite2D" parent="Carpet" unique_id=1370347075]
+[node name="M17" type="Sprite2D" parent="Props/Carpet" unique_id=1370347075]
 position = Vector2(64, 162)
 rotation = 3.1415927
 texture = ExtResource("16_psl12")
 
-[node name="L10" type="Sprite2D" parent="Carpet" unique_id=2024945602]
+[node name="L10" type="Sprite2D" parent="Props/Carpet" unique_id=2024945602]
 position = Vector2(319, 162)
 rotation = -3.1415925
 texture = ExtResource("15_gnsmo")
 
-[node name="L12" type="Sprite2D" parent="Carpet" unique_id=1766825470]
+[node name="L12" type="Sprite2D" parent="Props/Carpet" unique_id=1766825470]
 position = Vector2(0, 162)
 texture = ExtResource("17_oyb3p")
 
-[node name="L13" type="Sprite2D" parent="Carpet" unique_id=46516001]
+[node name="L13" type="Sprite2D" parent="Props/Carpet" unique_id=46516001]
 position = Vector2(319, 0)
 rotation = -3.1415925
 texture = ExtResource("17_oyb3p")
 
-[node name="P8" type="Sprite2D" parent="Carpet" unique_id=944166436]
+[node name="P8" type="Sprite2D" parent="Props/Carpet" unique_id=944166436]
 position = Vector2(-18, 98)
 texture = ExtResource("18_jvnna")
 
-[node name="P9" type="Sprite2D" parent="Carpet" unique_id=236296658]
+[node name="P9" type="Sprite2D" parent="Props/Carpet" unique_id=236296658]
 position = Vector2(-18, 34)
 texture = ExtResource("18_jvnna")
 
-[node name="P10" type="Sprite2D" parent="Carpet" unique_id=1758215654]
+[node name="P10" type="Sprite2D" parent="Props/Carpet" unique_id=1758215654]
 position = Vector2(337, 34)
 rotation = 3.1415927
 texture = ExtResource("18_jvnna")
 
-[node name="P11" type="Sprite2D" parent="Carpet" unique_id=1547437018]
+[node name="P11" type="Sprite2D" parent="Props/Carpet" unique_id=1547437018]
 position = Vector2(337, 98)
 rotation = 3.1415927
 texture = ExtResource("18_jvnna")
 
-[node name="S12" type="Sprite2D" parent="Carpet" unique_id=634584051]
+[node name="S12" type="Sprite2D" parent="Props/Carpet" unique_id=634584051]
 position = Vector2(46, 98)
 texture = ExtResource("19_b48ew")
 
-[node name="S13" type="Sprite2D" parent="Carpet" unique_id=483030435]
+[node name="S13" type="Sprite2D" parent="Props/Carpet" unique_id=483030435]
 position = Vector2(110, 98)
 texture = ExtResource("19_b48ew")
 
-[node name="S14" type="Sprite2D" parent="Carpet" unique_id=1036755848]
+[node name="S14" type="Sprite2D" parent="Props/Carpet" unique_id=1036755848]
 position = Vector2(173, 98)
 texture = ExtResource("19_b48ew")
 
-[node name="S15" type="Sprite2D" parent="Carpet" unique_id=2047289332]
+[node name="S15" type="Sprite2D" parent="Props/Carpet" unique_id=2047289332]
 position = Vector2(237, 98)
 texture = ExtResource("19_b48ew")
 
-[node name="S16" type="Sprite2D" parent="Carpet" unique_id=1639985095]
+[node name="S16" type="Sprite2D" parent="Props/Carpet" unique_id=1639985095]
 position = Vector2(287, 98)
 texture = ExtResource("19_b48ew")
 
-[node name="S17" type="Sprite2D" parent="Carpet" unique_id=183784355]
+[node name="S17" type="Sprite2D" parent="Props/Carpet" unique_id=183784355]
 position = Vector2(287, 52)
 texture = ExtResource("19_b48ew")
 
-[node name="S18" type="Sprite2D" parent="Carpet" unique_id=22224769]
+[node name="S18" type="Sprite2D" parent="Props/Carpet" unique_id=22224769]
 position = Vector2(223, 52)
 texture = ExtResource("19_b48ew")
 
-[node name="S19" type="Sprite2D" parent="Carpet" unique_id=35353117]
+[node name="S19" type="Sprite2D" parent="Props/Carpet" unique_id=35353117]
 position = Vector2(160, 52)
 texture = ExtResource("19_b48ew")
 
-[node name="S20" type="Sprite2D" parent="Carpet" unique_id=882395339]
+[node name="S20" type="Sprite2D" parent="Props/Carpet" unique_id=882395339]
 position = Vector2(96, 52)
 texture = ExtResource("19_b48ew")
 
-[node name="S21" type="Sprite2D" parent="Carpet" unique_id=1246615278]
+[node name="S21" type="Sprite2D" parent="Props/Carpet" unique_id=1246615278]
 position = Vector2(37, 49)
 texture = ExtResource("19_b48ew")
 
-[node name="Carpet2" type="Node2D" parent="." unique_id=1189858872]
+[node name="Carpet2" type="Node2D" parent="Props" unique_id=1189858872]
 position = Vector2(1696, 222)
 
-[node name="L11" type="Sprite2D" parent="Carpet2" unique_id=488622828]
+[node name="L11" type="Sprite2D" parent="Props/Carpet2" unique_id=488622828]
 texture = ExtResource("15_gnsmo")
 
-[node name="M10" type="Sprite2D" parent="Carpet2" unique_id=1254078869]
+[node name="M10" type="Sprite2D" parent="Props/Carpet2" unique_id=1254078869]
 position = Vector2(64, 0)
 texture = ExtResource("16_psl12")
 
-[node name="M11" type="Sprite2D" parent="Carpet2" unique_id=658971018]
+[node name="M11" type="Sprite2D" parent="Props/Carpet2" unique_id=658971018]
 position = Vector2(128, 0)
 texture = ExtResource("16_psl12")
 
-[node name="M12" type="Sprite2D" parent="Carpet2" unique_id=1317175985]
+[node name="M12" type="Sprite2D" parent="Props/Carpet2" unique_id=1317175985]
 position = Vector2(191, 0)
 texture = ExtResource("16_psl12")
 
-[node name="M13" type="Sprite2D" parent="Carpet2" unique_id=49337797]
+[node name="M13" type="Sprite2D" parent="Props/Carpet2" unique_id=49337797]
 position = Vector2(255, 0)
 texture = ExtResource("16_psl12")
 
-[node name="M14" type="Sprite2D" parent="Carpet2" unique_id=1099314741]
+[node name="M14" type="Sprite2D" parent="Props/Carpet2" unique_id=1099314741]
 position = Vector2(255, 162)
 rotation = 3.1415927
 texture = ExtResource("16_psl12")
 
-[node name="M15" type="Sprite2D" parent="Carpet2" unique_id=2104335799]
+[node name="M15" type="Sprite2D" parent="Props/Carpet2" unique_id=2104335799]
 position = Vector2(191, 162)
 rotation = 3.1415927
 texture = ExtResource("16_psl12")
 
-[node name="M16" type="Sprite2D" parent="Carpet2" unique_id=771903605]
+[node name="M16" type="Sprite2D" parent="Props/Carpet2" unique_id=771903605]
 position = Vector2(128, 162)
 rotation = 3.1415927
 texture = ExtResource("16_psl12")
 
-[node name="M17" type="Sprite2D" parent="Carpet2" unique_id=264290999]
+[node name="M17" type="Sprite2D" parent="Props/Carpet2" unique_id=264290999]
 position = Vector2(64, 162)
 rotation = 3.1415927
 texture = ExtResource("16_psl12")
 
-[node name="L10" type="Sprite2D" parent="Carpet2" unique_id=2007170009]
+[node name="L10" type="Sprite2D" parent="Props/Carpet2" unique_id=2007170009]
 position = Vector2(319, 162)
 rotation = -3.1415925
 texture = ExtResource("15_gnsmo")
 
-[node name="L12" type="Sprite2D" parent="Carpet2" unique_id=1478041655]
+[node name="L12" type="Sprite2D" parent="Props/Carpet2" unique_id=1478041655]
 position = Vector2(0, 162)
 texture = ExtResource("17_oyb3p")
 
-[node name="L13" type="Sprite2D" parent="Carpet2" unique_id=1219410924]
+[node name="L13" type="Sprite2D" parent="Props/Carpet2" unique_id=1219410924]
 position = Vector2(319, 0)
 rotation = -3.1415925
 texture = ExtResource("17_oyb3p")
 
-[node name="P8" type="Sprite2D" parent="Carpet2" unique_id=757672028]
+[node name="P8" type="Sprite2D" parent="Props/Carpet2" unique_id=757672028]
 position = Vector2(-18, 98)
 texture = ExtResource("18_jvnna")
 
-[node name="P9" type="Sprite2D" parent="Carpet2" unique_id=791554042]
+[node name="P9" type="Sprite2D" parent="Props/Carpet2" unique_id=791554042]
 position = Vector2(-18, 34)
 texture = ExtResource("18_jvnna")
 
-[node name="P10" type="Sprite2D" parent="Carpet2" unique_id=799724224]
+[node name="P10" type="Sprite2D" parent="Props/Carpet2" unique_id=799724224]
 position = Vector2(337, 34)
 rotation = 3.1415927
 texture = ExtResource("18_jvnna")
 
-[node name="P11" type="Sprite2D" parent="Carpet2" unique_id=1086052560]
+[node name="P11" type="Sprite2D" parent="Props/Carpet2" unique_id=1086052560]
 position = Vector2(337, 98)
 rotation = 3.1415927
 texture = ExtResource("18_jvnna")
 
-[node name="S12" type="Sprite2D" parent="Carpet2" unique_id=81720514]
+[node name="S12" type="Sprite2D" parent="Props/Carpet2" unique_id=81720514]
 position = Vector2(46, 98)
 texture = ExtResource("19_b48ew")
 
-[node name="S13" type="Sprite2D" parent="Carpet2" unique_id=1957192468]
+[node name="S13" type="Sprite2D" parent="Props/Carpet2" unique_id=1957192468]
 position = Vector2(110, 98)
 texture = ExtResource("19_b48ew")
 
-[node name="S14" type="Sprite2D" parent="Carpet2" unique_id=2112604311]
+[node name="S14" type="Sprite2D" parent="Props/Carpet2" unique_id=2112604311]
 position = Vector2(173, 98)
 texture = ExtResource("19_b48ew")
 
-[node name="S15" type="Sprite2D" parent="Carpet2" unique_id=2010421644]
+[node name="S15" type="Sprite2D" parent="Props/Carpet2" unique_id=2010421644]
 position = Vector2(237, 98)
 texture = ExtResource("19_b48ew")
 
-[node name="S16" type="Sprite2D" parent="Carpet2" unique_id=1789785997]
+[node name="S16" type="Sprite2D" parent="Props/Carpet2" unique_id=1789785997]
 position = Vector2(287, 98)
 texture = ExtResource("19_b48ew")
 
-[node name="S17" type="Sprite2D" parent="Carpet2" unique_id=424023691]
+[node name="S17" type="Sprite2D" parent="Props/Carpet2" unique_id=424023691]
 position = Vector2(287, 52)
 texture = ExtResource("19_b48ew")
 
-[node name="S18" type="Sprite2D" parent="Carpet2" unique_id=483610914]
+[node name="S18" type="Sprite2D" parent="Props/Carpet2" unique_id=483610914]
 position = Vector2(223, 52)
 texture = ExtResource("19_b48ew")
 
-[node name="S19" type="Sprite2D" parent="Carpet2" unique_id=1365793916]
+[node name="S19" type="Sprite2D" parent="Props/Carpet2" unique_id=1365793916]
 position = Vector2(160, 52)
 texture = ExtResource("19_b48ew")
 
-[node name="S20" type="Sprite2D" parent="Carpet2" unique_id=1119151118]
+[node name="S20" type="Sprite2D" parent="Props/Carpet2" unique_id=1119151118]
 position = Vector2(96, 52)
 texture = ExtResource("19_b48ew")
 
-[node name="S21" type="Sprite2D" parent="Carpet2" unique_id=1244831940]
+[node name="S21" type="Sprite2D" parent="Props/Carpet2" unique_id=1244831940]
 position = Vector2(37, 49)
 texture = ExtResource("19_b48ew")
 
