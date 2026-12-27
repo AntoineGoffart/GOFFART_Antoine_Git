@@ -24,6 +24,7 @@
 [ext_resource type="Texture2D" uid="uid://cyu2677nptgxv" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/11.png" id="20_glbrk"]
 [ext_resource type="Texture2D" uid="uid://cpw1xwluaieux" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Characters/Player/Legs/12.png" id="21_c0rrp"]
 [ext_resource type="Script" uid="uid://co3ofwev6exna" path="res://Scenes/TheMole/TheMoleHUD.gd" id="24_v3nmy"]
+[ext_resource type="FontFile" uid="uid://cwd3smmvtdtph" path="res://Asset/kenney_kenney-fonts/Fonts/Kenney Pixel Square.ttf" id="25_yfvpv"]
 [ext_resource type="AudioStream" uid="uid://b5mf0ewfddxvb" path="res://Asset/kenney_rpg-audio/Audio/drawKnife2.ogg" id="26_yfvpv"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_vyxod"]
@@ -144,24 +145,27 @@ offset_left = 46.0
 offset_top = 593.0
 offset_right = 117.0
 offset_bottom = 616.0
+theme_override_fonts/font = ExtResource("25_yfvpv")
 text = "KillCount"
 
 [node name="heal_Button" type="Button" parent="CanvasLayer/HUD" unique_id=1555602009]
 layout_mode = 1
-offset_left = 44.0
-offset_top = 97.0
-offset_right = 103.0
-offset_bottom = 128.0
+offset_left = 43.0
+offset_top = 99.0
+offset_right = 102.0
+offset_bottom = 131.0
+theme_override_fonts/font = ExtResource("25_yfvpv")
 text = "Heal"
 
 [node name="Label" type="Label" parent="CanvasLayer/HUD" unique_id=1958208798]
 visible = false
 modulate = Color(1, 0, 0, 1)
 layout_mode = 0
-offset_left = 164.0
+offset_left = 187.0
 offset_top = 35.0
-offset_right = 224.0
-offset_bottom = 58.0
+offset_right = 277.0
+offset_bottom = 59.0
+theme_override_fonts/font = ExtResource("25_yfvpv")
 text = "Life Full"
 
 [node name="AudioListener2D" type="AudioListener2D" parent="." unique_id=1785092660]

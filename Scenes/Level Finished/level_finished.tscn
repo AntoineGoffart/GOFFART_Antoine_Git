@@ -1,0 +1,600 @@
+[gd_scene format=3 uid="uid://de4yfd2ol7mb7"]
+
+[ext_resource type="Texture2D" uid="uid://bg5poh6co13cd" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Decor/Backs_tiles_decals/Dungeon/ruins/big_ruins1.png" id="1_5e475"]
+[ext_resource type="FontFile" uid="uid://cwd3smmvtdtph" path="res://Asset/kenney_kenney-fonts/Fonts/Kenney Pixel Square.ttf" id="2_ulobu"]
+[ext_resource type="Script" uid="uid://pg8itev57wwt" path="res://Scenes/Level Finished/level_finished_label.gd" id="3_8v1kp"]
+[ext_resource type="Texture2D" uid="uid://c4w1nnd036gxl" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/1.png" id="4_yu78c"]
+[ext_resource type="Texture2D" uid="uid://c8b7icx2xjuoy" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/2.png" id="5_wj24l"]
+[ext_resource type="Texture2D" uid="uid://c3jaynpl6ww4x" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/3.png" id="6_4r6ab"]
+[ext_resource type="Texture2D" uid="uid://bpy8f2y1tj3ku" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/4.png" id="7_p4nc8"]
+[ext_resource type="Texture2D" uid="uid://b4x7qmuxpctmt" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/5.png" id="8_38gaj"]
+[ext_resource type="Texture2D" uid="uid://ft81xejgmdpw" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/6.png" id="9_0npod"]
+[ext_resource type="Texture2D" uid="uid://wrhicgio6ss3" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/7.png" id="10_dtdcd"]
+[ext_resource type="Texture2D" uid="uid://cuq4rslafa7n6" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/8.png" id="11_onbwr"]
+[ext_resource type="Texture2D" uid="uid://dccxdp3pljm5i" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/9.png" id="12_w1isl"]
+[ext_resource type="Texture2D" uid="uid://bwf0vhi1x7nyc" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/10.png" id="13_l3osv"]
+[ext_resource type="Texture2D" uid="uid://b5sfnq5qdgmj" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/11.png" id="14_6x4qn"]
+[ext_resource type="Texture2D" uid="uid://cmvi51fvewovg" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/12.png" id="15_ddavk"]
+[ext_resource type="Texture2D" uid="uid://brexrywmlalg6" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/13.png" id="16_7cfyo"]
+[ext_resource type="Texture2D" uid="uid://c2f16l8eu72pf" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/14.png" id="17_5xat6"]
+[ext_resource type="Texture2D" uid="uid://ddtaxh1x2bsj1" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/15.png" id="18_woggb"]
+[ext_resource type="Texture2D" uid="uid://dx6adsuwygug6" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/16.png" id="19_2kkww"]
+[ext_resource type="Texture2D" uid="uid://du0ys8c62tank" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/17.png" id="20_7df1i"]
+[ext_resource type="Texture2D" uid="uid://ccmei1ah3ypdg" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/18.png" id="21_l80cr"]
+[ext_resource type="Texture2D" uid="uid://b6gfv14clcgvk" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/19.png" id="22_7h7ps"]
+[ext_resource type="Texture2D" uid="uid://d1o3p7vjilkic" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/20.png" id="23_7003y"]
+[ext_resource type="Texture2D" uid="uid://cnncknfoklqsj" path="res://Asset/Sir Ultraviolence assets/Sir Ultraviolence assets/Interface/Stage_complete/21.png" id="24_8cpjv"]
+[ext_resource type="AudioStream" uid="uid://e7wpba6dc6iy" path="res://Asset/JDSherbert - Minigame Music Pack [FREE]/JDSherbert - Minigame Music Pack [FREE]/Stereo/mp3/JDSherbert - Minigame Music Pack - Digital Waves.mp3" id="25_x0cgn"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5v3e5"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_yu78c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_wj24l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_4r6ab")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_p4nc8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_38gaj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_0npod")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_dtdcd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_onbwr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_w1isl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_l3osv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_6x4qn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_ddavk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_7cfyo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_5xat6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_woggb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_2kkww")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_7df1i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_l80cr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_7h7ps")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_7003y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_8cpjv")
+}],
+"loop": 0,
+"name": &"Level_finished",
+"speed": 5.0
+}]
+
+[node name="Level_finished" type="Control" unique_id=1561662237]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -111.0
+offset_bottom = -140.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CanvasLayer" type="Node2D" parent="." unique_id=2104647679]
+show_behind_parent = true
+
+[node name="BigRuins1" type="Sprite2D" parent="CanvasLayer" unique_id=376153206]
+show_behind_parent = true
+position = Vector2(53, 53)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins2" type="Sprite2D" parent="CanvasLayer" unique_id=1036630881]
+show_behind_parent = true
+position = Vector2(155, 53)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins3" type="Sprite2D" parent="CanvasLayer" unique_id=915899178]
+show_behind_parent = true
+position = Vector2(256, 54)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins4" type="Sprite2D" parent="CanvasLayer" unique_id=459648034]
+show_behind_parent = true
+position = Vector2(358, 55)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins5" type="Sprite2D" parent="CanvasLayer" unique_id=983974276]
+show_behind_parent = true
+position = Vector2(460, 55)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins6" type="Sprite2D" parent="CanvasLayer" unique_id=308815418]
+show_behind_parent = true
+position = Vector2(561, 56)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins7" type="Sprite2D" parent="CanvasLayer" unique_id=1646652002]
+show_behind_parent = true
+position = Vector2(664, 53)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins8" type="Sprite2D" parent="CanvasLayer" unique_id=768871080]
+show_behind_parent = true
+position = Vector2(766, 53)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins9" type="Sprite2D" parent="CanvasLayer" unique_id=1488554645]
+show_behind_parent = true
+position = Vector2(867, 54)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins10" type="Sprite2D" parent="CanvasLayer" unique_id=696354542]
+show_behind_parent = true
+position = Vector2(969, 55)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins11" type="Sprite2D" parent="CanvasLayer" unique_id=1897738206]
+show_behind_parent = true
+position = Vector2(1071, 55)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins12" type="Sprite2D" parent="CanvasLayer" unique_id=750552065]
+show_behind_parent = true
+position = Vector2(1172, 56)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins13" type="Sprite2D" parent="CanvasLayer" unique_id=1413581649]
+show_behind_parent = true
+position = Vector2(53, 156)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins14" type="Sprite2D" parent="CanvasLayer" unique_id=1220139514]
+show_behind_parent = true
+position = Vector2(155, 156)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins15" type="Sprite2D" parent="CanvasLayer" unique_id=1533000836]
+show_behind_parent = true
+position = Vector2(256, 157)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins16" type="Sprite2D" parent="CanvasLayer" unique_id=1270346909]
+show_behind_parent = true
+position = Vector2(358, 158)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins17" type="Sprite2D" parent="CanvasLayer" unique_id=713330254]
+show_behind_parent = true
+position = Vector2(460, 158)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins18" type="Sprite2D" parent="CanvasLayer" unique_id=1652111745]
+show_behind_parent = true
+position = Vector2(561, 159)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins19" type="Sprite2D" parent="CanvasLayer" unique_id=1751967589]
+show_behind_parent = true
+position = Vector2(664, 156)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins20" type="Sprite2D" parent="CanvasLayer" unique_id=991932749]
+show_behind_parent = true
+position = Vector2(766, 156)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins21" type="Sprite2D" parent="CanvasLayer" unique_id=1368040502]
+show_behind_parent = true
+position = Vector2(867, 157)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins22" type="Sprite2D" parent="CanvasLayer" unique_id=333065681]
+show_behind_parent = true
+position = Vector2(969, 158)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins23" type="Sprite2D" parent="CanvasLayer" unique_id=2129050913]
+show_behind_parent = true
+position = Vector2(1071, 158)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins24" type="Sprite2D" parent="CanvasLayer" unique_id=710001280]
+show_behind_parent = true
+position = Vector2(1172, 159)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins25" type="Sprite2D" parent="CanvasLayer" unique_id=1643548278]
+show_behind_parent = true
+position = Vector2(53, 258)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins26" type="Sprite2D" parent="CanvasLayer" unique_id=258548151]
+show_behind_parent = true
+position = Vector2(155, 258)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins27" type="Sprite2D" parent="CanvasLayer" unique_id=1710531821]
+show_behind_parent = true
+position = Vector2(256, 259)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins28" type="Sprite2D" parent="CanvasLayer" unique_id=744257065]
+show_behind_parent = true
+position = Vector2(358, 260)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins29" type="Sprite2D" parent="CanvasLayer" unique_id=711658411]
+show_behind_parent = true
+position = Vector2(460, 260)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins30" type="Sprite2D" parent="CanvasLayer" unique_id=1741335218]
+show_behind_parent = true
+position = Vector2(561, 261)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins31" type="Sprite2D" parent="CanvasLayer" unique_id=493493312]
+show_behind_parent = true
+position = Vector2(664, 258)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins32" type="Sprite2D" parent="CanvasLayer" unique_id=332480935]
+show_behind_parent = true
+position = Vector2(766, 258)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins33" type="Sprite2D" parent="CanvasLayer" unique_id=550032807]
+show_behind_parent = true
+position = Vector2(867, 259)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins34" type="Sprite2D" parent="CanvasLayer" unique_id=1477872824]
+show_behind_parent = true
+position = Vector2(969, 260)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins35" type="Sprite2D" parent="CanvasLayer" unique_id=1158018907]
+show_behind_parent = true
+position = Vector2(1071, 260)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins36" type="Sprite2D" parent="CanvasLayer" unique_id=697653479]
+show_behind_parent = true
+position = Vector2(1172, 261)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins37" type="Sprite2D" parent="CanvasLayer" unique_id=1626645791]
+show_behind_parent = true
+position = Vector2(53, 360)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins38" type="Sprite2D" parent="CanvasLayer" unique_id=1680818941]
+show_behind_parent = true
+position = Vector2(155, 360)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins39" type="Sprite2D" parent="CanvasLayer" unique_id=1969111901]
+show_behind_parent = true
+position = Vector2(256, 361)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins40" type="Sprite2D" parent="CanvasLayer" unique_id=1449933212]
+show_behind_parent = true
+position = Vector2(358, 362)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins41" type="Sprite2D" parent="CanvasLayer" unique_id=1325163350]
+show_behind_parent = true
+position = Vector2(460, 362)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins42" type="Sprite2D" parent="CanvasLayer" unique_id=292040391]
+show_behind_parent = true
+position = Vector2(561, 363)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins43" type="Sprite2D" parent="CanvasLayer" unique_id=92902435]
+show_behind_parent = true
+position = Vector2(664, 360)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins44" type="Sprite2D" parent="CanvasLayer" unique_id=394025347]
+show_behind_parent = true
+position = Vector2(766, 360)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins45" type="Sprite2D" parent="CanvasLayer" unique_id=1732938042]
+show_behind_parent = true
+position = Vector2(867, 361)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins46" type="Sprite2D" parent="CanvasLayer" unique_id=1330270550]
+show_behind_parent = true
+position = Vector2(969, 362)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins47" type="Sprite2D" parent="CanvasLayer" unique_id=1598959541]
+show_behind_parent = true
+position = Vector2(1071, 362)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins48" type="Sprite2D" parent="CanvasLayer" unique_id=1628777490]
+show_behind_parent = true
+position = Vector2(1172, 363)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins49" type="Sprite2D" parent="CanvasLayer" unique_id=255805870]
+show_behind_parent = true
+position = Vector2(53, 463)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins50" type="Sprite2D" parent="CanvasLayer" unique_id=2000781536]
+show_behind_parent = true
+position = Vector2(155, 463)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins51" type="Sprite2D" parent="CanvasLayer" unique_id=2103626219]
+show_behind_parent = true
+position = Vector2(256, 464)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins52" type="Sprite2D" parent="CanvasLayer" unique_id=1604423498]
+show_behind_parent = true
+position = Vector2(358, 465)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins53" type="Sprite2D" parent="CanvasLayer" unique_id=153016969]
+show_behind_parent = true
+position = Vector2(460, 465)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins54" type="Sprite2D" parent="CanvasLayer" unique_id=1464049850]
+show_behind_parent = true
+position = Vector2(561, 466)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins55" type="Sprite2D" parent="CanvasLayer" unique_id=788850755]
+show_behind_parent = true
+position = Vector2(664, 463)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins56" type="Sprite2D" parent="CanvasLayer" unique_id=214556459]
+show_behind_parent = true
+position = Vector2(766, 463)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins57" type="Sprite2D" parent="CanvasLayer" unique_id=1094707124]
+show_behind_parent = true
+position = Vector2(867, 464)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins58" type="Sprite2D" parent="CanvasLayer" unique_id=841736278]
+show_behind_parent = true
+position = Vector2(969, 465)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins59" type="Sprite2D" parent="CanvasLayer" unique_id=1837593303]
+show_behind_parent = true
+position = Vector2(1071, 465)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins60" type="Sprite2D" parent="CanvasLayer" unique_id=991710601]
+show_behind_parent = true
+position = Vector2(1172, 466)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins61" type="Sprite2D" parent="CanvasLayer" unique_id=1031982469]
+show_behind_parent = true
+position = Vector2(53, 565)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins62" type="Sprite2D" parent="CanvasLayer" unique_id=2033595550]
+show_behind_parent = true
+position = Vector2(155, 565)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins63" type="Sprite2D" parent="CanvasLayer" unique_id=138572522]
+show_behind_parent = true
+position = Vector2(256, 566)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins64" type="Sprite2D" parent="CanvasLayer" unique_id=1784220677]
+show_behind_parent = true
+position = Vector2(358, 567)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins65" type="Sprite2D" parent="CanvasLayer" unique_id=1932478745]
+show_behind_parent = true
+position = Vector2(460, 567)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins66" type="Sprite2D" parent="CanvasLayer" unique_id=898852958]
+show_behind_parent = true
+position = Vector2(561, 568)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins67" type="Sprite2D" parent="CanvasLayer" unique_id=985256986]
+show_behind_parent = true
+position = Vector2(664, 565)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins68" type="Sprite2D" parent="CanvasLayer" unique_id=105906032]
+show_behind_parent = true
+position = Vector2(766, 565)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins69" type="Sprite2D" parent="CanvasLayer" unique_id=1081725502]
+show_behind_parent = true
+position = Vector2(867, 566)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins70" type="Sprite2D" parent="CanvasLayer" unique_id=1092811978]
+show_behind_parent = true
+position = Vector2(969, 567)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins71" type="Sprite2D" parent="CanvasLayer" unique_id=441711853]
+show_behind_parent = true
+position = Vector2(1071, 567)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins72" type="Sprite2D" parent="CanvasLayer" unique_id=1259806763]
+show_behind_parent = true
+position = Vector2(1172, 568)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins73" type="Sprite2D" parent="CanvasLayer" unique_id=1436020563]
+show_behind_parent = true
+position = Vector2(53, 667)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins74" type="Sprite2D" parent="CanvasLayer" unique_id=1289613216]
+show_behind_parent = true
+position = Vector2(155, 667)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins75" type="Sprite2D" parent="CanvasLayer" unique_id=1742258101]
+show_behind_parent = true
+position = Vector2(256, 668)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins76" type="Sprite2D" parent="CanvasLayer" unique_id=588146123]
+show_behind_parent = true
+position = Vector2(358, 669)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins77" type="Sprite2D" parent="CanvasLayer" unique_id=864397961]
+show_behind_parent = true
+position = Vector2(460, 669)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins78" type="Sprite2D" parent="CanvasLayer" unique_id=1111602990]
+show_behind_parent = true
+position = Vector2(561, 670)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins79" type="Sprite2D" parent="CanvasLayer" unique_id=1838704461]
+show_behind_parent = true
+position = Vector2(664, 667)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins80" type="Sprite2D" parent="CanvasLayer" unique_id=820397889]
+show_behind_parent = true
+position = Vector2(766, 667)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins81" type="Sprite2D" parent="CanvasLayer" unique_id=1917861893]
+show_behind_parent = true
+position = Vector2(867, 668)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins82" type="Sprite2D" parent="CanvasLayer" unique_id=1054464580]
+show_behind_parent = true
+position = Vector2(969, 669)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins83" type="Sprite2D" parent="CanvasLayer" unique_id=1244344534]
+show_behind_parent = true
+position = Vector2(1071, 669)
+texture = ExtResource("1_5e475")
+
+[node name="BigRuins84" type="Sprite2D" parent="CanvasLayer" unique_id=309008903]
+show_behind_parent = true
+position = Vector2(1172, 670)
+texture = ExtResource("1_5e475")
+
+[node name="Level_finished_label" type="Label" parent="." unique_id=488652663]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -90.49997
+offset_top = -16.999985
+offset_right = 979.5
+offset_bottom = 59.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.36246234, 0.7752485)
+theme_override_fonts/font = ExtResource("2_ulobu")
+theme_override_font_sizes/font_size = 35
+text = "Congratulations, level finished ! "
+script = ExtResource("3_8v1kp")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1844929074]
+show_behind_parent = true
+position = Vector2(563.19995, 261.5)
+scale = Vector2(1.5199999, 0.99999994)
+sprite_frames = SubResource("SpriteFrames_5v3e5")
+animation = &"Level_finished"
+speed_scale = 5.0
+
+[node name="Label3" type="Label" parent="." unique_id=1308371204]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -31.5
+offset_top = -122.0
+offset_right = 101.5
+offset_bottom = -99.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("2_ulobu")
+text = "Many thanks to : "
+
+[node name="Label2" type="Label" parent="." unique_id=784755373]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -192.5
+offset_top = -88.0
+offset_right = 319.5
+offset_bottom = 45.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("2_ulobu")
+text = "Gary Shaw (Assets \"Castle-Dungeon\")
+NovelY (Assets \"Sir Ultraviolence\")
+Sound effects : Kenney or www.kenney.nl
+Personnalised fonts : Kenney or www.kenney.nl
+Musics by JDSherbert – https://jdsherbert.itch.io"
+
+[node name="AudioListener2D" type="AudioListener2D" parent="." unique_id=1979163032]
+
+[node name="JdSherbertMinigameMusicPackDigitalWaves" type="AudioStreamPlayer" parent="AudioListener2D" unique_id=358384231]
+stream = ExtResource("25_x0cgn")
+volume_db = -10.0
